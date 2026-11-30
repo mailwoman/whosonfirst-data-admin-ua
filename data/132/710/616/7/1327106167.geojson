@@ -26,6 +26,12 @@
     "lbl:bbox":"32.00692,47.75509,32.04692,47.79509",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8219686138389: \"0ea16fd2-07e7-40ab-b870-31e043c200f6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":699056
+        "gn:id":699056,
+        "ovtr:id":"0ea16fd2-07e7-40ab-b870-31e043c200f6"
     },
     "wof:country":"UA",
     "wof:geomhash":"96317bb5f2ed14be0bbe01656b7cbfca",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1327106167,
-    "wof:lastmodified":1566591284,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novovasil'yevka",
     "wof:parent_id":102088157,
     "wof:placetype":"locality",

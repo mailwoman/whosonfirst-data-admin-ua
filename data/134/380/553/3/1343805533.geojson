@@ -26,6 +26,12 @@
     "lbl:bbox":"35.29809,47.14421,35.33809,47.18421",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8175374388714: \"08765c80-a7e7-4ce6-b2e8-45a7e7bd7deb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":697078
+        "gn:id":697078,
+        "ovtr:id":"08765c80-a7e7-4ce6-b2e8-45a7e7bd7deb"
     },
     "wof:country":"UA",
     "wof:geomhash":"840c5b5688ba5e94e769c50403cbfe7a",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1343805533,
-    "wof:lastmodified":1566591734,
+    "wof:lastmodified":1796066469,
     "wof:name":"Plodorodne",
     "wof:parent_id":102088247,
     "wof:placetype":"locality",

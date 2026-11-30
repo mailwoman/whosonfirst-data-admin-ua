@@ -26,6 +26,12 @@
     "lbl:bbox":"30.57668,50.15384,30.61668,50.19384",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8512562844060: \"ea2abc38-e4be-452b-9d00-be0332a9fbc1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":698941
+        "gn:id":698941,
+        "ovtr:id":"ea2abc38-e4be-452b-9d00-be0332a9fbc1"
     },
     "wof:country":"UA",
     "wof:geomhash":"9ec6ea43629f72520563b828db7bb65c",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1225923037,
-    "wof:lastmodified":1566594400,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novyye Bezradichi",
     "wof:parent_id":102088691,
     "wof:placetype":"locality",

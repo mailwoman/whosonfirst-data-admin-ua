@@ -26,6 +26,12 @@
     "lbl:bbox":"30.34122,47.646,30.38122,47.686",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8495556968152: \"fca5d136-a546-48b4-abe2-085035be227a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":710499
+        "gn:id":710499,
+        "ovtr:id":"fca5d136-a546-48b4-abe2-085035be227a"
     },
     "wof:country":"UA",
     "wof:geomhash":"213d4f77a4176d45a3679f7e2dc89bb5",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1276940539,
-    "wof:lastmodified":1566592166,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chervonyy Yar",
     "wof:parent_id":102088121,
     "wof:placetype":"locality",

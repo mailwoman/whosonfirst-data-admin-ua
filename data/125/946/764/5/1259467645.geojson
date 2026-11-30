@@ -26,6 +26,12 @@
     "lbl:bbox":"32.92539,46.59776,32.96539,46.63776",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8339446060752: \"ea24e06e-30e0-4e8a-aa3d-6a94a487d31e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":696176
+        "gn:id":696176,
+        "ovtr:id":"ea24e06e-30e0-4e8a-aa3d-6a94a487d31e"
     },
     "wof:country":"UA",
     "wof:geomhash":"9cee766a2338e36d451dd02e2836bd9e",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1259467645,
-    "wof:lastmodified":1566594279,
+    "wof:lastmodified":1796066469,
     "wof:name":"Proletarka",
     "wof:parent_id":102088007,
     "wof:placetype":"locality",

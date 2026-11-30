@@ -26,6 +26,12 @@
     "lbl:bbox":"33.80716,52.15569,33.84716,52.19569",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8030378208742: \"e476771f-6510-456b-b716-67d27f112c0c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":702638
+        "gn:id":702638,
+        "ovtr:id":"e476771f-6510-456b-b716-67d27f112c0c"
     },
     "wof:country":"UA",
     "wof:geomhash":"e731060f79ce24cee5c37ebe2d5713a3",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1259642053,
-    "wof:lastmodified":1566594255,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lukashenkov",
     "wof:parent_id":102089029,
     "wof:placetype":"locality",

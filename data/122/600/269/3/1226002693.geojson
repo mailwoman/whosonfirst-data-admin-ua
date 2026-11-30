@@ -26,6 +26,12 @@
     "lbl:bbox":"29.37958,48.51343,29.41958,48.55343",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8758560996574: \"ed465d70-65bc-44f8-9eb8-c4e76f971fd9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":708746
+        "gn:id":708746,
+        "ovtr:id":"ed465d70-65bc-44f8-9eb8-c4e76f971fd9"
     },
     "wof:country":"UA",
     "wof:geomhash":"b7606f1cc161819ac620adc413cefce2",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226002693,
-    "wof:lastmodified":1566594638,
+    "wof:lastmodified":1796066469,
     "wof:name":"Glubochek",
     "wof:parent_id":102088955,
     "wof:placetype":"locality",

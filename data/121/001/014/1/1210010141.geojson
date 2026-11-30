@@ -26,6 +26,12 @@
     "lbl:bbox":"32.28641,47.9692,32.32641,48.0092",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8758219080323: \"4f21ed90-e632-4659-94e4-c8c3b7c3b7e4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":693189
+        "gn:id":693189,
+        "ovtr:id":"4f21ed90-e632-4659-94e4-c8c3b7c3b7e4"
     },
     "wof:country":"UA",
     "wof:geomhash":"7a5d1fed8641357fe70002fb6e3a63bc",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1210010141,
-    "wof:lastmodified":1566592606,
+    "wof:lastmodified":1796066469,
     "wof:name":"Solntsevatka",
     "wof:parent_id":102088259,
     "wof:placetype":"locality",

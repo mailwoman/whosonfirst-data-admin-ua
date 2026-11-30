@@ -26,6 +26,12 @@
     "lbl:bbox":"34.28,47.98,34.32,48.02",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8466965321942: \"c5f58614-0a76-414d-b414-2c1cc335c35e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":707327
+        "gn:id":707327,
+        "ovtr:id":"c5f58614-0a76-414d-b414-2c1cc335c35e"
     },
     "wof:country":"UA",
     "wof:geomhash":"28d4f52ebc0a89ed6fcadd6a8d78f9da",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276553443,
-    "wof:lastmodified":1566592283,
+    "wof:lastmodified":1796066469,
     "wof:name":"Iverskoye",
     "wof:parent_id":102088437,
     "wof:placetype":"locality",

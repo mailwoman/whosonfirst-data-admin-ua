@@ -26,6 +26,12 @@
     "lbl:bbox":"25.18845,48.70944,25.22845,48.74944",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8913215950091: \"452299e0-e3e6-405d-aa13-ac5b55336f16\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":708918
+        "gn:id":708918,
+        "ovtr:id":"452299e0-e3e6-405d-aa13-ac5b55336f16"
     },
     "wof:country":"UA",
     "wof:geomhash":"284c64b378b1374bcdb7effa802cd707",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1276465385,
-    "wof:lastmodified":1566592270,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gavrylyak",
     "wof:parent_id":102088155,
     "wof:placetype":"locality",

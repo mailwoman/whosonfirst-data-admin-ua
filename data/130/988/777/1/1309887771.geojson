@@ -26,6 +26,12 @@
     "lbl:bbox":"32.29795,47.40761,32.33795,47.44761",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8319023068421: \"e9451065-9961-4121-9d36-c007f63d96a5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":698160
+        "gn:id":698160,
+        "ovtr:id":"e9451065-9961-4121-9d36-c007f63d96a5"
     },
     "wof:country":"UA",
     "wof:geomhash":"553cd9a6418498c329d3cbff51c3c474",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1309887771,
-    "wof:lastmodified":1566593872,
+    "wof:lastmodified":1796066469,
     "wof:name":"Otradne",
     "wof:parent_id":102088119,
     "wof:placetype":"locality",

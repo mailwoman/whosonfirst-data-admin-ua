@@ -26,6 +26,12 @@
     "lbl:bbox":"36.14389,48.9975,36.18389,49.0375",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8382925487485: \"d9fe12c1-8367-41a1-86b0-76a876e2d26b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":808605
+        "gn:id":808605,
+        "ovtr:id":"d9fe12c1-8367-41a1-86b0-76a876e2d26b"
     },
     "wof:country":"UA",
     "wof:geomhash":"277d91ff76e4a5ada803d2403da65244",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1293020933,
-    "wof:lastmodified":1566591976,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hryhorosova",
     "wof:parent_id":102088741,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"24.53145,49.17031,24.57145,49.21031",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8870074650446: \"b6ae406f-0266-4280-ba5b-f3fb1f0cf8f3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":700732
+        "gn:id":700732,
+        "ovtr:id":"b6ae406f-0266-4280-ba5b-f3fb1f0cf8f3"
     },
     "wof:country":"UA",
     "wof:geomhash":"4ac4f252d19eb67ff52d6e21f208638c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243089013,
-    "wof:lastmodified":1566593999,
+    "wof:lastmodified":1796066469,
     "wof:name":"Moshkovtse",
     "wof:parent_id":102088203,
     "wof:placetype":"locality",

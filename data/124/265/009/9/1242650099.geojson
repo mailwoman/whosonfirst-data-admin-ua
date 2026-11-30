@@ -26,6 +26,12 @@
     "lbl:bbox":"24.28225,49.91407,24.32225,49.95407",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8028001763887: \"0319f6a2-5382-4510-ab69-41b6fbdd48fc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":691120
+        "gn:id":691120,
+        "ovtr:id":"0319f6a2-5382-4510-ab69-41b6fbdd48fc"
     },
     "wof:country":"UA",
     "wof:geomhash":"210145d33ee63f99fb4e9f5b44c476f5",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242650099,
-    "wof:lastmodified":1566594174,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tseperuv",
     "wof:parent_id":102088459,
     "wof:placetype":"locality",

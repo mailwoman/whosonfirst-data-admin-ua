@@ -26,6 +26,12 @@
     "lbl:bbox":"23.57817,49.62703,23.61817,49.66703",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8468724666829: \"e847d16c-39ab-4ab5-a325-26466e336990\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":703852
+        "gn:id":703852,
+        "ovtr:id":"e847d16c-39ab-4ab5-a325-26466e336990"
     },
     "wof:country":"UA",
     "wof:geomhash":"09628e2728d3286324f900703abd731b",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1209078823,
-    "wof:lastmodified":1566592359,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kryukovets",
     "wof:parent_id":85633805,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"30.07207,48.7976,30.11207,48.8376",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8702953010135: \"2ceb419c-8c5c-4854-a9ae-a90da0c95858\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11524328
+        "gn:id":11524328,
+        "ovtr:id":"2ceb419c-8c5c-4854-a9ae-a90da0c95858"
     },
     "wof:country":"UA",
     "wof:geomhash":"f776fe4964cb038c51ee901b29562371",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310705229,
-    "wof:lastmodified":1566592916,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verbovata",
     "wof:parent_id":102088349,
     "wof:placetype":"locality",

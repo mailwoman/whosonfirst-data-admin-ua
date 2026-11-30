@@ -26,6 +26,12 @@
     "lbl:bbox":"29.7598,47.2946,29.7998,47.3346",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8931255490818: \"6e508d84-da6e-4187-9ff9-056d08d075fd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":864873
+        "gn:id":864873,
+        "ovtr:id":"6e508d84-da6e-4187-9ff9-056d08d075fd"
     },
     "wof:country":"UA",
     "wof:geomhash":"c45bca2504ef6ab3ff6ffe79e338ae2d",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1259946205,
-    "wof:lastmodified":1566594340,
+    "wof:lastmodified":1796066469,
     "wof:name":"Elyzavetivka",
     "wof:parent_id":102088023,
     "wof:placetype":"locality",

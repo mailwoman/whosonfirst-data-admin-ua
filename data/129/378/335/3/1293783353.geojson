@@ -26,6 +26,12 @@
     "lbl:bbox":"36.28603,47.85021,36.32603,47.89021",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8774026141792: \"c05a34b8-963f-4342-9537-1af4f8e7595f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9114096
+        "gn:id":9114096,
+        "ovtr:id":"c05a34b8-963f-4342-9537-1af4f8e7595f"
     },
     "wof:country":"UA",
     "wof:geomhash":"19d449a9a9efadfd44a69c2e19f8eaf4",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293783353,
-    "wof:lastmodified":1566591911,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kyrpychne",
     "wof:parent_id":102088497,
     "wof:placetype":"locality",

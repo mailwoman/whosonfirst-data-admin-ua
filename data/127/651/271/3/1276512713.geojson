@@ -26,6 +26,12 @@
     "lbl:bbox":"35.31102,49.42417,35.35102,49.46417",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8214730368106: \"bf98a3d1-b9c8-4ce2-832e-c0a2cd10d484\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":706330
+        "gn:id":706330,
+        "ovtr:id":"bf98a3d1-b9c8-4ce2-832e-c0a2cd10d484"
     },
     "wof:country":"UA",
     "wof:geomhash":"d602d8d80009c45f79a4f5fe06fd897f",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1276512713,
-    "wof:lastmodified":1566592160,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kholodno Pleso",
     "wof:parent_id":102088761,
     "wof:placetype":"locality",

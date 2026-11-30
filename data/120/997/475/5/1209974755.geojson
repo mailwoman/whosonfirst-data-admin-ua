@@ -26,6 +26,12 @@
     "lbl:bbox":"29.77313,48.56035,29.81313,48.60035",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8140907469530: \"a733721b-b1a4-4d4e-94b3-61f099620dbd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":693291
+        "gn:id":693291,
+        "ovtr:id":"a733721b-b1a4-4d4e-94b3-61f099620dbd"
     },
     "wof:country":"UA",
     "wof:geomhash":"3588a28e94d1ac4cabae2ea30657e024",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209974755,
-    "wof:lastmodified":1566592404,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sokirany",
     "wof:parent_id":102088297,
     "wof:placetype":"locality",

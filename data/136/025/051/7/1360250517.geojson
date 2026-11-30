@@ -26,6 +26,12 @@
     "lbl:bbox":"33.73783,49.91642,33.77783,49.95642",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8027270592187: \"0e0978a1-dcc1-4fca-8c9e-71e4b61b28c4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8718599
+        "gn:id":8718599,
+        "ovtr:id":"0e0978a1-dcc1-4fca-8c9e-71e4b61b28c4"
     },
     "wof:country":"UA",
     "wof:geomhash":"417805f81724da41a6d6d3ac70be913d",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1360250517,
-    "wof:lastmodified":1566593120,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kopivshchyna",
     "wof:parent_id":1108815689,
     "wof:placetype":"locality",

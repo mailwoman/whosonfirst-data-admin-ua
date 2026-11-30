@@ -26,6 +26,12 @@
     "lbl:bbox":"27.77693,48.89963,27.81693,48.93963",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8110732589035: \"4b717ead-98db-4e92-9cca-f297f43a846e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":704822
+        "gn:id":704822,
+        "ovtr:id":"4b717ead-98db-4e92-9cca-f297f43a846e"
     },
     "wof:country":"UA",
     "wof:geomhash":"2b9ff251d63313803b3f5c2ab9d4f063",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293657767,
-    "wof:lastmodified":1566591814,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kosharintsy",
     "wof:parent_id":102088309,
     "wof:placetype":"locality",

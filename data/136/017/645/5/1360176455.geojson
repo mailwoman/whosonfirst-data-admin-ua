@@ -26,6 +26,12 @@
     "lbl:bbox":"24.43199,49.42381,24.47199,49.46381",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8696199829937: \"43503765-9118-4312-be56-443e1cec523a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":712465
+        "gn:id":712465,
+        "ovtr:id":"43503765-9118-4312-be56-443e1cec523a"
     },
     "wof:country":"UA",
     "wof:geomhash":"f60a8da0037bb97abcf50d70f6703cc4",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1360176455,
-    "wof:lastmodified":1566593151,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ben'kovtse",
     "wof:parent_id":102088281,
     "wof:placetype":"locality",

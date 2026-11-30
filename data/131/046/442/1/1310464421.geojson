@@ -26,6 +26,12 @@
     "lbl:bbox":"34.91464,49.85406,34.95464,49.89406",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8818559527564: \"4fe55229-0f3d-41cd-9717-eeb204f19744\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":712274
+        "gn:id":712274,
+        "ovtr:id":"4fe55229-0f3d-41cd-9717-eeb204f19744"
     },
     "wof:country":"UA",
     "wof:geomhash":"181c1c2ae21b4a35ddd5ab7cc3b8bb26",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1310464421,
-    "wof:lastmodified":1566592905,
+    "wof:lastmodified":1796066469,
     "wof:name":"Berezovo",
     "wof:parent_id":102088813,
     "wof:placetype":"locality",

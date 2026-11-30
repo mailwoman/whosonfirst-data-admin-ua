@@ -26,6 +26,12 @@
     "lbl:bbox":"23.28251,49.65431,23.32251,49.69431",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8383767508888: \"93694f2d-dbb5-45ab-8e20-80e0e6636055\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":704726
+        "gn:id":704726,
+        "ovtr:id":"93694f2d-dbb5-45ab-8e20-80e0e6636055"
     },
     "wof:country":"UA",
     "wof:geomhash":"abf61a6a1ae6b1d9a0b6c11917d80938",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293853609,
-    "wof:lastmodified":1566591894,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kostsel'niki",
     "wof:parent_id":102088333,
     "wof:placetype":"locality",

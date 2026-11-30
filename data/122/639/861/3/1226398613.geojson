@@ -26,6 +26,12 @@
     "lbl:bbox":"25.14044,49.13058,25.18044,49.17058",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8241237654918: \"971da248-8540-4c3e-a1f5-7eb441f2e8a0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":691211
+        "gn:id":691211,
+        "ovtr:id":"971da248-8540-4c3e-a1f5-7eb441f2e8a0"
     },
     "wof:country":"UA",
     "wof:geomhash":"e9453d72d54cb4ba14bf7e0bafb50019",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226398613,
-    "wof:lastmodified":1566594617,
+    "wof:lastmodified":1796066469,
     "wof:name":"Trudolyubovka",
     "wof:parent_id":102088211,
     "wof:placetype":"locality",

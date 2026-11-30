@@ -26,6 +26,12 @@
     "lbl:bbox":"30.98842,47.3779,31.02842,47.4179",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8660240433501: \"c8252387-8c38-4bd2-a4d0-f149727873a7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":689733
+        "gn:id":689733,
+        "ovtr:id":"c8252387-8c38-4bd2-a4d0-f149727873a7"
     },
     "wof:country":"UA",
     "wof:geomhash":"e886c20d4db3cab3cc172b690823e3a4",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1309969735,
-    "wof:lastmodified":1566593793,
+    "wof:lastmodified":1796066469,
     "wof:name":"Veselyy",
     "wof:parent_id":102088133,
     "wof:placetype":"locality",

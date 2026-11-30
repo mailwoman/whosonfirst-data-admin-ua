@@ -26,6 +26,12 @@
     "lbl:bbox":"34.83,46.88,34.87,46.92",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8040232219351: \"8b265eb3-34b5-4242-b673-6e06ff332f04\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":701234
+        "gn:id":701234,
+        "ovtr:id":"8b265eb3-34b5-4242-b673-6e06ff332f04"
     },
     "wof:country":"UA",
     "wof:geomhash":"9fd1400547392ae34acecea773b98486",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1209281635,
-    "wof:lastmodified":1566592581,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bilorits'ke",
     "wof:parent_id":85633805,
     "wof:placetype":"locality",

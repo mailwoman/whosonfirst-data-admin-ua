@@ -26,6 +26,12 @@
     "lbl:bbox":"32.30412,47.56102,32.34412,47.60102",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8237859927530: \"dc309f03-e65c-489f-9199-611e1f6224cf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":701501
+        "gn:id":701501,
+        "ovtr:id":"dc309f03-e65c-489f-9199-611e1f6224cf"
     },
     "wof:country":"UA",
     "wof:geomhash":"d6ee45f459b9c377406d63a23cb38272",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1327305621,
-    "wof:lastmodified":1566591073,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mayorovka",
     "wof:parent_id":102088199,
     "wof:placetype":"locality",

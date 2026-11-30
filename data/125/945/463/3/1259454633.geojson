@@ -26,6 +26,12 @@
     "lbl:bbox":"31.84692,46.74446,31.88692,46.78446",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8816290907913: \"38f7abee-beb1-4ba5-b2b7-62ad609440db\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":706638
+        "gn:id":706638,
+        "ovtr:id":"38f7abee-beb1-4ba5-b2b7-62ad609440db"
     },
     "wof:country":"UA",
     "wof:geomhash":"2b9152a260e74954c138e08ccc2f1a05",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1259454633,
-    "wof:lastmodified":1566594367,
+    "wof:lastmodified":1796066469,
     "wof:name":"Katelino",
     "wof:parent_id":1108815679,
     "wof:placetype":"locality",

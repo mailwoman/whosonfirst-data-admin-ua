@@ -26,6 +26,12 @@
     "lbl:bbox":"38.27102,47.45258,38.31102,47.49258",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8984345584384: \"70a22eb1-2c0a-4621-8f69-39ef89898306\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":543667
+        "gn:id":543667,
+        "ovtr:id":"70a22eb1-2c0a-4621-8f69-39ef89898306"
     },
     "wof:country":"UA",
     "wof:geomhash":"529387b572ad5093075334dcc587274a",
@@ -73,7 +80,7 @@
         }
     ],
     "wof:id":1310410333,
-    "wof:lastmodified":1566592908,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kotlyarivs'ke",
     "wof:parent_id":102088451,
     "wof:placetype":"locality",

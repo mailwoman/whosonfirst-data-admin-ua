@@ -26,6 +26,12 @@
     "lbl:bbox":"27.62758,49.03016,27.66758,49.07016",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8071211816293: \"11e5943c-d443-4257-8f58-c8c265a28544\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":698684
+        "gn:id":698684,
+        "ovtr:id":"11e5943c-d443-4257-8f58-c8c265a28544"
     },
     "wof:country":"UA",
     "wof:geomhash":"c4c3f437ccfcfcdc35fc7fdf0a6547a8",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209872121,
-    "wof:lastmodified":1566592551,
+    "wof:lastmodified":1796066469,
     "wof:name":"Okladnoye",
     "wof:parent_id":102088309,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"31.19088,46.79439,31.23088,46.83439",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8340415714141: \"bccca5f1-27f8-4648-bdac-4ee65f4a0887\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":713489
+        "gn:id":713489,
+        "ovtr:id":"bccca5f1-27f8-4648-bdac-4ee65f4a0887"
     },
     "wof:country":"UA",
     "wof:geomhash":"71ab7d3595a2f075ca7e7ffe44cb0d50",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243235275,
-    "wof:lastmodified":1566594079,
+    "wof:lastmodified":1796066469,
     "wof:name":"Anatol'yevka",
     "wof:parent_id":102088033,
     "wof:placetype":"locality",

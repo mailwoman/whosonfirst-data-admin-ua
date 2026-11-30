@@ -26,6 +26,12 @@
     "lbl:bbox":"32.5319,47.36975,32.5719,47.40975",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8145576253691: \"423a7a9d-577c-4183-bb77-a54a723942f4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":692789
+        "gn:id":692789,
+        "ovtr:id":"423a7a9d-577c-4183-bb77-a54a723942f4"
     },
     "wof:country":"UA",
     "wof:geomhash":"3a2f733ac4c09e3ceb484337d3954bf5",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1259446741,
-    "wof:lastmodified":1566594372,
+    "wof:lastmodified":1796066469,
     "wof:name":"Starosoldatskiy",
     "wof:parent_id":102088119,
     "wof:placetype":"locality",

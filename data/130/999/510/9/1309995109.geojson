@@ -26,6 +26,12 @@
     "lbl:bbox":"26.73987,49.57304,26.77987,49.61304",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8041823442337: \"441349b2-5c20-4568-9f42-fb4e28115ef2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":696696
+        "gn:id":696696,
+        "ovtr:id":"441349b2-5c20-4568-9f42-fb4e28115ef2"
     },
     "wof:country":"UA",
     "wof:geomhash":"afa251e15f14c4a9e19c50906058aafc",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1309995109,
-    "wof:lastmodified":1566593805,
+    "wof:lastmodified":1796066469,
     "wof:name":"Polevyye Grenevtsy",
     "wof:parent_id":1108815719,
     "wof:placetype":"locality",

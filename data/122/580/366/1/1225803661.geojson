@@ -26,6 +26,12 @@
     "lbl:bbox":"33.29227,50.97235,33.33227,51.01235",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8728138799276: \"25d008f7-627f-4775-b564-471319760db5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -100,7 +106,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":690943
+        "gn:id":690943,
+        "ovtr:id":"25d008f7-627f-4775-b564-471319760db5"
     },
     "wof:country":"UA",
     "wof:geomhash":"548eccfc09336771929e0376f3cba389",
@@ -114,7 +121,7 @@
         }
     ],
     "wof:id":1225803661,
-    "wof:lastmodified":1566594522,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tarutyne",
     "wof:parent_id":1108815701,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"28.96232,49.08132,29.00232,49.12132",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8728623473124: \"616b003e-aa6d-4408-8eae-356fb884ec5c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":688884
+        "gn:id":688884,
+        "ovtr:id":"616b003e-aa6d-4408-8eae-356fb884ec5c"
     },
     "wof:country":"UA",
     "wof:geomhash":"7cc95002075cc5a0233ce1e89c4bc5c2",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209170229,
-    "wof:lastmodified":1566592574,
+    "wof:lastmodified":1796066469,
     "wof:name":"Voytovtsy",
     "wof:parent_id":85633805,
     "wof:placetype":"locality",

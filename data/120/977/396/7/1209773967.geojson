@@ -26,6 +26,12 @@
     "lbl:bbox":"25.21618,49.67494,25.25618,49.71494",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8003642308008: \"e6903708-6641-45ba-8be9-00f6163b11cf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":687027
+        "gn:id":687027,
+        "ovtr:id":"e6903708-6641-45ba-8be9-00f6163b11cf"
     },
     "wof:country":"UA",
     "wof:geomhash":"5b0cf69c92df0e1239a4583a567c3a76",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209773967,
-    "wof:lastmodified":1566592422,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zhukovtse",
     "wof:parent_id":102088409,
     "wof:placetype":"locality",

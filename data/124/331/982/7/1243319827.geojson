@@ -26,6 +26,12 @@
     "lbl:bbox":"25.85283,49.95512,25.89283,49.99512",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8242766349569: \"5ac5d21b-8048-4061-9882-1427da902467\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":696965
+        "gn:id":696965,
+        "ovtr:id":"5ac5d21b-8048-4061-9882-1427da902467"
     },
     "wof:country":"UA",
     "wof:geomhash":"939859ca81cfe81d2ced351a2182c6a4",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1243319827,
-    "wof:lastmodified":1566593991,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pidhaytsi",
     "wof:parent_id":102088517,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"23.20433,49.35826,23.24433,49.39826",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8450266753917: \"6a890ccb-83fa-4dfa-8f5b-dcdc75c872cf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":702829
+        "gn:id":702829,
+        "ovtr:id":"6a890ccb-83fa-4dfa-8f5b-dcdc75c872cf"
     },
     "wof:country":"UA",
     "wof:geomhash":"2b95c44d80e4cc905e9937c58d97b59d",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1293571837,
-    "wof:lastmodified":1566591936,
+    "wof:lastmodified":1796066469,
     "wof:name":"Luposhno",
     "wof:parent_id":1108815683,
     "wof:placetype":"locality",

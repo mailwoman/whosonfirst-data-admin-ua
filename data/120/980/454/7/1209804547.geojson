@@ -26,6 +26,12 @@
     "lbl:bbox":"26.79025,49.30483,26.83025,49.34483",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8679036837736: \"4f5310a0-1065-470e-854b-14eabf389c10\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":713399
+        "gn:id":713399,
+        "ovtr:id":"4f5310a0-1065-470e-854b-14eabf389c10"
     },
     "wof:country":"UA",
     "wof:geomhash":"147b53654cecb2d5a2de0cb4f78ea1d7",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1209804547,
-    "wof:lastmodified":1566592555,
+    "wof:lastmodified":1796066469,
     "wof:name":"Andriykivtsi",
     "wof:parent_id":1108815719,
     "wof:placetype":"locality",

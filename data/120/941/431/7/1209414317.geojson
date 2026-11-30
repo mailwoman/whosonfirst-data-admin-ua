@@ -26,6 +26,12 @@
     "lbl:bbox":"34.60047,47.59536,34.64047,47.63536",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8589764096408: \"7a2e3819-c362-49d2-8e93-4e7be5d89a9c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":701665
+        "gn:id":701665,
+        "ovtr:id":"7a2e3819-c362-49d2-8e93-4e7be5d89a9c"
     },
     "wof:country":"UA",
     "wof:geomhash":"28cb3080551e3c51107cd0d399df2a78",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1209414317,
-    "wof:lastmodified":1566592437,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mar'yevka",
     "wof:parent_id":85633805,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"26.65968,49.66221,26.69968,49.70221",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8422617551729: \"2f62387a-8b81-4573-87cb-9376136fd677\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":701966
+        "gn:id":701966,
+        "ovtr:id":"2f62387a-8b81-4573-87cb-9376136fd677"
     },
     "wof:country":"UA",
     "wof:geomhash":"25b29a92b7a8503fd3341c2d78fe84db",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276639635,
-    "wof:lastmodified":1566592294,
+    "wof:lastmodified":1796066469,
     "wof:name":"Malyye Zozulintsy",
     "wof:parent_id":102088455,
     "wof:placetype":"locality",

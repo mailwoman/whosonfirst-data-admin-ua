@@ -26,6 +26,12 @@
     "lbl:bbox":"30.38035,47.10031,30.42035,47.14031",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8260019172631: \"1a72d861-edce-48ed-839b-2b3bf3655765\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":693749
+        "gn:id":693749,
+        "ovtr:id":"1a72d861-edce-48ed-839b-2b3bf3655765"
     },
     "wof:country":"UA",
     "wof:geomhash":"98986ee85a257d49062b1df09a43968b",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1259956003,
-    "wof:lastmodified":1566594313,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sirotskoye Vtoroye",
     "wof:parent_id":102088047,
     "wof:placetype":"locality",

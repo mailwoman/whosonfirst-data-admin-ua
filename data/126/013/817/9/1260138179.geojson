@@ -26,6 +26,12 @@
     "lbl:bbox":"28.23271,49.25844,28.27271,49.29844",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8411551703092: \"352bb785-c6ae-477e-a73f-cb08ad639076\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":702634
+        "gn:id":702634,
+        "ovtr:id":"352bb785-c6ae-477e-a73f-cb08ad639076"
     },
     "wof:country":"UA",
     "wof:geomhash":"30609c76f6fc89c59c98f8c8600165de",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260138179,
-    "wof:lastmodified":1566592710,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lukashevka",
     "wof:parent_id":102088419,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"32.43714,50.60472,32.47714,50.64472",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8999586578363: \"f2e782a2-064f-4086-add4-32e5c1d81225\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8530479
+        "gn:id":8530479,
+        "ovtr:id":"f2e782a2-064f-4086-add4-32e5c1d81225"
     },
     "wof:country":"UA",
     "wof:geomhash":"a66bcc8439ea05b07c8988c13007f856",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1260292537,
-    "wof:lastmodified":1566592761,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kapustyntsi",
     "wof:parent_id":1108815727,
     "wof:placetype":"locality",

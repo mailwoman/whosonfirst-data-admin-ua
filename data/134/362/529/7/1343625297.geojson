@@ -26,6 +26,12 @@
     "lbl:bbox":"31.94108,47.31355,31.98108,47.35355",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8307107403710: \"d0f10cf2-d2de-4664-9184-521f9ab67217\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":699151
+        "gn:id":699151,
+        "ovtr:id":"d0f10cf2-d2de-4664-9184-521f9ab67217"
     },
     "wof:country":"UA",
     "wof:geomhash":"6b51c9f61b980778b60d8539abb3cc16",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343625297,
-    "wof:lastmodified":1566591495,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novoshmidovka",
     "wof:parent_id":102088105,
     "wof:placetype":"locality",

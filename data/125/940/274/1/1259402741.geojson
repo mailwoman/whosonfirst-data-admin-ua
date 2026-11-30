@@ -26,6 +26,12 @@
     "lbl:bbox":"36.58898,49.06195,36.62898,49.10195",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8484133425994: \"db406ec9-d8bd-49fa-a497-1ae6a74eb252\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":809135
+        "gn:id":809135,
+        "ovtr:id":"db406ec9-d8bd-49fa-a497-1ae6a74eb252"
     },
     "wof:country":"UA",
     "wof:geomhash":"8a6072c15794d802cb462d4496ca50bf",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259402741,
-    "wof:lastmodified":1566594283,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tikhopol'ye",
     "wof:parent_id":102088741,
     "wof:placetype":"locality",

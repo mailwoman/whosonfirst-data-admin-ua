@@ -26,6 +26,12 @@
     "lbl:bbox":"23.68271,49.82473,23.72271,49.86473",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8821846434415: \"4a41d743-5b71-4b86-a6e3-6d7c8ad11924\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":687521
+        "gn:id":687521,
+        "ovtr:id":"4a41d743-5b71-4b86-a6e3-6d7c8ad11924"
     },
     "wof:country":"UA",
     "wof:geomhash":"69c81dc6873d0b35e701ab9142ac87da",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310375145,
-    "wof:lastmodified":1566592981,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zavereshitsa",
     "wof:parent_id":102088313,
     "wof:placetype":"locality",

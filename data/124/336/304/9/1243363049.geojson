@@ -26,6 +26,12 @@
     "lbl:bbox":"36.76763,48.18796,36.80763,48.22796",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8376475370967: \"b71eb6d4-6f7d-4095-acdd-1f9d0433c7fe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":710373
+        "gn:id":710373,
+        "ovtr:id":"b71eb6d4-6f7d-4095-acdd-1f9d0433c7fe"
     },
     "wof:country":"UA",
     "wof:geomhash":"bfabd46fb86acf5e2fbd1bee68bde96a",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1243363049,
-    "wof:lastmodified":1566593988,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chuhuyeve",
     "wof:parent_id":102088607,
     "wof:placetype":"locality",

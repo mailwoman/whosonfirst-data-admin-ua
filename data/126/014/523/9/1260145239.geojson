@@ -26,6 +26,12 @@
     "lbl:bbox":"25.32133,50.08436,25.36133,50.12436",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8854848497167: \"ebb1885a-d9a4-47b1-9545-2978c0bce41b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":712780
+        "gn:id":712780,
+        "ovtr:id":"ebb1885a-d9a4-47b1-9545-2978c0bce41b"
     },
     "wof:country":"UA",
     "wof:geomhash":"4418b2a50b1ce33152a866a83897a654",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1260145239,
-    "wof:lastmodified":1566592718,
+    "wof:lastmodified":1796066469,
     "wof:name":"Basharuvka",
     "wof:parent_id":102088507,
     "wof:placetype":"locality",

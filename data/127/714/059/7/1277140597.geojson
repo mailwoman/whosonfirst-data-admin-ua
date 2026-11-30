@@ -26,6 +26,12 @@
     "lbl:bbox":"31.74215,47.08988,31.78215,47.12988",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8671942060182: \"7a18996b-89fd-4b01-9763-9c39462d7620\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":699580
+        "gn:id":699580,
+        "ovtr:id":"7a18996b-89fd-4b01-9763-9c39462d7620"
     },
     "wof:country":"UA",
     "wof:geomhash":"1ba8eb5676c521c9bbc74eb3e8dce4a1",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1277140597,
-    "wof:lastmodified":1566592211,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novohrihorivka",
     "wof:parent_id":1108815757,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"30.42838,48.53392,30.46838,48.57392",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8904712280447: \"a9380d19-7930-4006-ab4e-6327b0e3de9d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":703920
+        "gn:id":703920,
+        "ovtr:id":"a9380d19-7930-4006-ab4e-6327b0e3de9d"
     },
     "wof:country":"UA",
     "wof:geomhash":"1f197e9153e74739be5aeec4f81c2bfd",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1309706247,
-    "wof:lastmodified":1566593816,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kruten'koye",
     "wof:parent_id":102088275,
     "wof:placetype":"locality",

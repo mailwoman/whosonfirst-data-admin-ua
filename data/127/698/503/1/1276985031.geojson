@@ -26,6 +26,12 @@
     "lbl:bbox":"37.61194,49.13469,37.65194,49.17469",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8678176311081: \"2bf00bf2-ab50-4f06-9f5b-703a09a00c10\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":704876
+        "gn:id":704876,
+        "ovtr:id":"2bf00bf2-ab50-4f06-9f5b-703a09a00c10"
     },
     "wof:country":"UA",
     "wof:geomhash":"e7aa764991c02d9737f15e0f0e1f7e0e",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1276985031,
-    "wof:lastmodified":1566592320,
+    "wof:lastmodified":1796066469,
     "wof:name":"Koroviy Yar",
     "wof:parent_id":1108815627,
     "wof:placetype":"locality",

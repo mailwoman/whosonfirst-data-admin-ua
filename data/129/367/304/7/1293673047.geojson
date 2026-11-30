@@ -26,6 +26,12 @@
     "lbl:bbox":"27.81058,49.31985,27.85058,49.35985",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8307905628064: \"8c2aa8ee-33cb-41d6-a380-59f86c4fc4ca\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":701522
+        "gn:id":701522,
+        "ovtr:id":"8c2aa8ee-33cb-41d6-a380-59f86c4fc4ca"
     },
     "wof:country":"UA",
     "wof:geomhash":"9ae953c618d685d9861683288ed8c663",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293673047,
-    "wof:lastmodified":1566591956,
+    "wof:lastmodified":1796066469,
     "wof:name":"Maydan Sakhnivskiy",
     "wof:parent_id":102088391,
     "wof:placetype":"locality",

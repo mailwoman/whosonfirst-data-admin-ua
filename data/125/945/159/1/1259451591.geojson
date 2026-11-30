@@ -26,6 +26,12 @@
     "lbl:bbox":"29.59768,48.98949,29.63768,49.02949",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8275770790941: \"40c06d7e-688b-4fbe-a935-8e4112476e86\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":695416
+        "gn:id":695416,
+        "ovtr:id":"40c06d7e-688b-4fbe-a935-8e4112476e86"
     },
     "wof:country":"UA",
     "wof:geomhash":"3a5af393b8c209fabbaaed41477984f1",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259451591,
-    "wof:lastmodified":1566594365,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rossokhovata",
     "wof:parent_id":102088381,
     "wof:placetype":"locality",

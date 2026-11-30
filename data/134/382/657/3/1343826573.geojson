@@ -26,6 +26,12 @@
     "lbl:bbox":"25.839,48.68219,25.879,48.72219",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8774091866873: \"9d3000c8-b645-4c66-80fa-dfc985b3298e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":708624
+        "gn:id":708624,
+        "ovtr:id":"9d3000c8-b645-4c66-80fa-dfc985b3298e"
     },
     "wof:country":"UA",
     "wof:geomhash":"e13dca90f503f318310349447a9c1bff",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343826573,
-    "wof:lastmodified":1566591614,
+    "wof:lastmodified":1796066469,
     "wof:name":"Goligrady",
     "wof:parent_id":102088159,
     "wof:placetype":"locality",

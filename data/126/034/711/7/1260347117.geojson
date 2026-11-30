@@ -26,6 +26,12 @@
     "lbl:bbox":"25.95897,49.9349,25.99897,49.9749",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8415490843185: \"72810056-c848-4089-ade0-a3feadbd57fb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":701581
+        "gn:id":701581,
+        "ovtr:id":"72810056-c848-4089-ade0-a3feadbd57fb"
     },
     "wof:country":"UA",
     "wof:geomhash":"37d585a40b3e5a9abd48f5c1a5859a81",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1260347117,
-    "wof:lastmodified":1566592794,
+    "wof:lastmodified":1796066469,
     "wof:name":"Matveyevtsy",
     "wof:parent_id":102088517,
     "wof:placetype":"locality",

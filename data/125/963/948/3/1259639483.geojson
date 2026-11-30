@@ -26,6 +26,12 @@
     "lbl:bbox":"27.71587,48.838,27.75587,48.878",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8570404065572: \"4794c599-8193-45fb-95fd-14dd846046a4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":689146
+        "gn:id":689146,
+        "ovtr:id":"4794c599-8193-45fb-95fd-14dd846046a4"
     },
     "wof:country":"UA",
     "wof:geomhash":"4a4de654734ae3067d562804aff1c90d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259639483,
-    "wof:lastmodified":1566594248,
+    "wof:lastmodified":1796066469,
     "wof:name":"Volodiyevtsy",
     "wof:parent_id":102088309,
     "wof:placetype":"locality",

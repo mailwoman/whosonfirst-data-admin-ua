@@ -26,6 +26,12 @@
     "lbl:bbox":"29.25657,47.60754,29.29657,47.64754",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8182522825864: \"ffd62986-560c-457d-b75b-567e40caf436\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":860032
+        "gn:id":860032,
+        "ovtr:id":"ffd62986-560c-457d-b75b-567e40caf436"
     },
     "wof:country":"UA",
     "wof:geomhash":"4661e88ec8a3a2f0a0b1f58eaa20c43d",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1309675265,
-    "wof:lastmodified":1566593847,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sahaydak",
     "wof:parent_id":102088029,
     "wof:placetype":"locality",

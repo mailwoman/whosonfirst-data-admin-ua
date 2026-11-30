@@ -26,6 +26,12 @@
     "lbl:bbox":"31.20352,48.64142,31.24352,48.68142",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8565893778088: \"1c342ece-ea44-4b60-bdf7-16dd87779d54\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":688574
+        "gn:id":688574,
+        "ovtr:id":"1c342ece-ea44-4b60-bdf7-16dd87779d54"
     },
     "wof:country":"UA",
     "wof:geomhash":"fe16e401d66db6261fb9d6b40596f049",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226337355,
-    "wof:lastmodified":1566594459,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yakimovka",
     "wof:parent_id":102088367,
     "wof:placetype":"locality",

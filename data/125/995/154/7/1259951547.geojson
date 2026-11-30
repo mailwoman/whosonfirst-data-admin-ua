@@ -26,6 +26,12 @@
     "lbl:bbox":"32.66888,47.69818,32.70888,47.73818",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8944424594889: \"392b32ce-eadf-44f5-b09d-88ef074ec59a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":713493
+        "gn:id":713493,
+        "ovtr:id":"392b32ce-eadf-44f5-b09d-88ef074ec59a"
     },
     "wof:country":"UA",
     "wof:geomhash":"7ed9038343533ac2956d5a0c02a43030",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1259951547,
-    "wof:lastmodified":1566594312,
+    "wof:lastmodified":1796066469,
     "wof:name":"Anastas'yevka",
     "wof:parent_id":102088199,
     "wof:placetype":"locality",

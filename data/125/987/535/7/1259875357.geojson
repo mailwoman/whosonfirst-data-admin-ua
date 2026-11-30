@@ -26,6 +26,12 @@
     "lbl:bbox":"27.2492,49.24209,27.2892,49.28209",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8401903296371: \"d43b6d85-401e-459d-bb17-8a36f03eed0d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":704325
+        "gn:id":704325,
+        "ovtr:id":"d43b6d85-401e-459d-bb17-8a36f03eed0d"
     },
     "wof:country":"UA",
     "wof:geomhash":"0f5f6f3202a5203a62edaabd3c8c0fa3",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259875357,
-    "wof:lastmodified":1566594354,
+    "wof:lastmodified":1796066469,
     "wof:name":"Krasnoselki",
     "wof:parent_id":102088343,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"30.1089,47.65196,30.1489,47.69196",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8317677171643: \"d898bdac-05fd-49bd-89b9-f02209c938ba\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":690084
+        "gn:id":690084,
+        "ovtr:id":"d898bdac-05fd-49bd-89b9-f02209c938ba"
     },
     "wof:country":"UA",
     "wof:geomhash":"ba96b16e1c4eea3e7e6ab3ae85b15cc3",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310477829,
-    "wof:lastmodified":1566592931,
+    "wof:lastmodified":1796066469,
     "wof:name":"Veliko-Boyarka",
     "wof:parent_id":102088083,
     "wof:placetype":"locality",

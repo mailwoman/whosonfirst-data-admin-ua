@@ -26,6 +26,12 @@
     "lbl:bbox":"37.34,49.50639,37.38,49.54639",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8812361491047: \"2c4d1171-f96d-4d21-b28e-42d57a5e0343\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":710714
+        "gn:id":710714,
+        "ovtr:id":"2c4d1171-f96d-4d21-b28e-42d57a5e0343"
     },
     "wof:country":"UA",
     "wof:geomhash":"f34418e0f66650634b7cd75866988eb8",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209026611,
-    "wof:lastmodified":1566592524,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chornobayivka",
     "wof:parent_id":85633805,
     "wof:placetype":"locality",

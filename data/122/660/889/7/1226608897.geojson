@@ -26,6 +26,12 @@
     "lbl:bbox":"32.18493,47.30323,32.22493,47.34323",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8539521648092: \"281dc438-9c69-4cb4-ae49-7c0b46fee94a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":699600
+        "gn:id":699600,
+        "ovtr:id":"281dc438-9c69-4cb4-ae49-7c0b46fee94a"
     },
     "wof:country":"UA",
     "wof:geomhash":"b03c27b9e09031c4bf0dc06cb532c32d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226608897,
-    "wof:lastmodified":1566594479,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novo-Fontanka",
     "wof:parent_id":102088119,
     "wof:placetype":"locality",

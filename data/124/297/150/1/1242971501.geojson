@@ -26,6 +26,12 @@
     "lbl:bbox":"25.70738,48.60664,25.74738,48.64664",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8920920287581: \"29885cab-65f6-414e-a148-5182f3dd3a7b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":686792
+        "gn:id":686792,
+        "ovtr:id":"29885cab-65f6-414e-a148-5182f3dd3a7b"
     },
     "wof:country":"UA",
     "wof:geomhash":"336962a02092dc73d9cedb2a90d45520",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1242971501,
-    "wof:lastmodified":1566594179,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zvinyache",
     "wof:parent_id":102088111,
     "wof:placetype":"locality",

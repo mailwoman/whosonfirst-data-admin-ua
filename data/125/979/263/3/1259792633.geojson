@@ -26,6 +26,12 @@
     "lbl:bbox":"32.24387,49.49755,32.28387,49.53755",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8534336423527: \"75ebeed9-89dd-4e67-8bc9-94ae3d2bbe9f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11180425
+        "gn:id":11180425,
+        "ovtr:id":"75ebeed9-89dd-4e67-8bc9-94ae3d2bbe9f"
     },
     "wof:country":"UA",
     "wof:geomhash":"6de91d5e4243ea3afb58ab17293be0cc",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1259792633,
-    "wof:lastmodified":1566594278,
+    "wof:lastmodified":1796066469,
     "wof:name":"Voronytsi",
     "wof:parent_id":102088669,
     "wof:placetype":"locality",

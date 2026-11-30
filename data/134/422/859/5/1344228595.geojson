@@ -26,6 +26,12 @@
     "lbl:bbox":"32.24931,47.52973,32.28931,47.56973",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8555586251535: \"f0479dae-ba07-4de7-a461-b42c668766a8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":688120
+        "gn:id":688120,
+        "ovtr:id":"f0479dae-ba07-4de7-a461-b42c668766a8"
     },
     "wof:country":"UA",
     "wof:geomhash":"e8b679b7a183b56db9e6231059331a08",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1344228595,
-    "wof:lastmodified":1566591536,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yermolovka",
     "wof:parent_id":102088119,
     "wof:placetype":"locality",

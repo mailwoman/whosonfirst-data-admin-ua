@@ -26,6 +26,12 @@
     "lbl:bbox":"34.24629,49.84146,34.28629,49.88146",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8719779008170: \"0382b764-0356-4b2b-9eaa-ded377ec9b5b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":713423
+        "gn:id":713423,
+        "ovtr:id":"0382b764-0356-4b2b-9eaa-ded377ec9b5b"
     },
     "wof:country":"UA",
     "wof:geomhash":"bda4ff1675b7e3c9d1e0e318f49006f0",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1276416059,
-    "wof:lastmodified":1566592267,
+    "wof:lastmodified":1796066469,
     "wof:name":"Andreenky",
     "wof:parent_id":102088795,
     "wof:placetype":"locality",

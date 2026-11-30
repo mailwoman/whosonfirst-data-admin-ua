@@ -26,6 +26,12 @@
     "lbl:bbox":"36.13533,47.28245,36.17533,47.32245",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8616603340538: \"335460d0-09dc-4b80-8bea-e324db3dc9c6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":703841
+        "gn:id":703841,
+        "ovtr:id":"335460d0-09dc-4b80-8bea-e324db3dc9c6"
     },
     "wof:country":"UA",
     "wof:geomhash":"97e491d1064c7776ac9271bfe1b90353",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1209763239,
-    "wof:lastmodified":1566592464,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kryzhchino",
     "wof:parent_id":85688851,
     "wof:placetype":"locality",

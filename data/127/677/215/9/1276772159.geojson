@@ -26,6 +26,12 @@
     "lbl:bbox":"31.85078,49.83246,31.89078,49.87246",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8589295869957: \"c61cb018-8a44-4017-b0bf-b79a700cc23a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":697098
+        "gn:id":697098,
+        "ovtr:id":"c61cb018-8a44-4017-b0bf-b79a700cc23a"
     },
     "wof:country":"UA",
     "wof:geomhash":"c16219f3939c1d248da30c4dd4bc3563",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276772159,
-    "wof:lastmodified":1566592282,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pleshkany",
     "wof:parent_id":1108815745,
     "wof:placetype":"locality",

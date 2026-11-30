@@ -26,6 +26,12 @@
     "lbl:bbox":"33.19611,47.58424,33.23611,47.62424",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8651638847613: \"6603f832-b4df-43f4-b8fa-86ebc8ad0730\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":713465
+        "gn:id":713465,
+        "ovtr:id":"6603f832-b4df-43f4-b8fa-86ebc8ad0730"
     },
     "wof:country":"UA",
     "wof:geomhash":"0db0a00a747d8129e2e3ce8debf0a357",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1193015261,
-    "wof:lastmodified":1566592626,
+    "wof:lastmodified":1796066469,
     "wof:name":"Andreyevka",
     "wof:parent_id":102088239,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"32.63335,48.62762,32.67335,48.66762",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8809491042676: \"1a275f13-dbc8-4d4a-8710-fb2a2bb841f4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11183758
+        "gn:id":11183758,
+        "ovtr:id":"1a275f13-dbc8-4d4a-8710-fb2a2bb841f4"
     },
     "wof:country":"UA",
     "wof:geomhash":"5659e5a6efbdf90d50c871d5b6c293cc",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1326618537,
-    "wof:lastmodified":1566591148,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sablyne",
     "wof:parent_id":102088479,
     "wof:placetype":"locality",

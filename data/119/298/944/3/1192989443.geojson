@@ -26,6 +26,12 @@
     "lbl:bbox":"30.92863,49.52537,30.96863,49.56537",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8020701660722: \"58d463dd-fe20-4f54-b1a7-16d68b70b42f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":691698
+        "gn:id":691698,
+        "ovtr:id":"58d463dd-fe20-4f54-b1a7-16d68b70b42f"
     },
     "wof:country":"UA",
     "wof:geomhash":"c3ecd5cddb44deb1735f55abde148f5f",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1192989443,
-    "wof:lastmodified":1566592668,
+    "wof:lastmodified":1796066469,
     "wof:name":"Teptiyevka",
     "wof:parent_id":102088563,
     "wof:placetype":"locality",

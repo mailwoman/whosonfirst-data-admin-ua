@@ -26,6 +26,12 @@
     "lbl:bbox":"31.16906,47.28705,31.20906,47.32705",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8494915897139: \"9d3ff1f2-a7ce-41eb-937d-c76d1405c873\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":708106
+        "gn:id":708106,
+        "ovtr:id":"9d3ff1f2-a7ce-41eb-937d-c76d1405c873"
     },
     "wof:country":"UA",
     "wof:geomhash":"c8adbab228d6ac779e2b8065ec0940cf",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1209887727,
-    "wof:lastmodified":1566592594,
+    "wof:lastmodified":1796066469,
     "wof:name":"Grigor'yevka",
     "wof:parent_id":102088065,
     "wof:placetype":"locality",

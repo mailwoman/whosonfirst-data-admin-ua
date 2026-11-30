@@ -26,6 +26,12 @@
     "lbl:bbox":"35.59077,48.13702,35.63077,48.17702",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8398908884012: \"dcd62426-bdc3-4cee-884d-91a4a9a87621\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":687486
+        "gn:id":687486,
+        "ovtr:id":"dcd62426-bdc3-4cee-884d-91a4a9a87621"
     },
     "wof:country":"UA",
     "wof:geomhash":"c0783c6d6c9f15de7be9c256083d2c17",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1293315523,
-    "wof:lastmodified":1566591810,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zarche",
     "wof:parent_id":1108815623,
     "wof:placetype":"locality",

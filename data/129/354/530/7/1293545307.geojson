@@ -26,6 +26,12 @@
     "lbl:bbox":"29.52659,48.49291,29.56659,48.53291",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8752904500466: \"94445ba9-5f26-45e4-9af3-3886c60dfaa5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":687538
+        "gn:id":687538,
+        "ovtr:id":"94445ba9-5f26-45e4-9af3-3886c60dfaa5"
     },
     "wof:country":"UA",
     "wof:geomhash":"85f0e33911fbc4b7529bcf45ca8bd738",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293545307,
-    "wof:lastmodified":1566591820,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zavadovka",
     "wof:parent_id":102088297,
     "wof:placetype":"locality",

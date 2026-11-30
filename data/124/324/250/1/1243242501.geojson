@@ -26,6 +26,12 @@
     "lbl:bbox":"31.29557,49.92852,31.33557,49.96852",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8766414898282: \"85e4cba2-d011-4d50-8bda-d1ddfeb4c72d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":690194
+        "gn:id":690194,
+        "ovtr:id":"85e4cba2-d011-4d50-8bda-d1ddfeb4c72d"
     },
     "wof:country":"UA",
     "wof:geomhash":"90ea733551a503e2d4c21e08f8a7b278",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243242501,
-    "wof:lastmodified":1566594074,
+    "wof:lastmodified":1796066469,
     "wof:name":"Velikiy Bukrin",
     "wof:parent_id":102088649,
     "wof:placetype":"locality",

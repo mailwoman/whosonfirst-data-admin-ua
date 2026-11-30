@@ -26,6 +26,12 @@
     "lbl:bbox":"33.50307,52.22814,33.54307,52.26814",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8475367657913: \"32b2df91-ed09-456f-9a11-c3b5c2cc65a1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":701423
+        "gn:id":701423,
+        "ovtr:id":"32b2df91-ed09-456f-9a11-c3b5c2cc65a1"
     },
     "wof:country":"UA",
     "wof:geomhash":"30009f53c79ba7c41d6405b09252d512",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1343931773,
-    "wof:lastmodified":1566591669,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mefedovka",
     "wof:parent_id":102089029,
     "wof:placetype":"locality",

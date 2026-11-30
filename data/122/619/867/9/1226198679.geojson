@@ -26,6 +26,12 @@
     "lbl:bbox":"26.03811,48.5849,26.07811,48.6249",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8265073557693: \"45bd0a0f-3f6c-4944-b876-2a9fb08ffb38\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":694833
+        "gn:id":694833,
+        "ovtr:id":"45bd0a0f-3f6c-4944-b876-2a9fb08ffb38"
     },
     "wof:country":"UA",
     "wof:geomhash":"668c9874882f27c9dd00cd0b500e4f3f",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1226198679,
-    "wof:lastmodified":1566594429,
+    "wof:lastmodified":1796066469,
     "wof:name":"Samuseni",
     "wof:parent_id":102088111,
     "wof:placetype":"locality",

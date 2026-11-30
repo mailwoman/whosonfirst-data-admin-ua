@@ -26,6 +26,12 @@
     "lbl:bbox":"28.70433,49.26807,28.74433,49.30807",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8822054079371: \"cfb07ba8-8c17-451b-b36e-5e438b038dfe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":704828
+        "gn:id":704828,
+        "ovtr:id":"cfb07ba8-8c17-451b-b36e-5e438b038dfe"
     },
     "wof:country":"UA",
     "wof:geomhash":"947dc00ef34051975140a880d7d799a0",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209874129,
-    "wof:lastmodified":1566592550,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kosakovka",
     "wof:parent_id":102088421,
     "wof:placetype":"locality",

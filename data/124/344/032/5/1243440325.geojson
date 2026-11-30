@@ -26,6 +26,12 @@
     "lbl:bbox":"29.72855,49.77883,29.76855,49.81883",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8894747456414: \"3cc15468-c32d-4bca-9431-3dee44bb0623\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":712217
+        "gn:id":712217,
+        "ovtr:id":"3cc15468-c32d-4bca-9431-3dee44bb0623"
     },
     "wof:country":"UA",
     "wof:geomhash":"87f8fd3cd793cb934046ef8723a527cb",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1243440325,
-    "wof:lastmodified":1566594215,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bespechna",
     "wof:parent_id":102088579,
     "wof:placetype":"locality",

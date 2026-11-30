@@ -26,6 +26,12 @@
     "lbl:bbox":"25.8741,50.44097,25.9141,50.48097",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8174464466069: \"9ae66d7e-f439-438b-9d96-920d20ddca25\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8450314
+        "gn:id":8450314,
+        "ovtr:id":"9ae66d7e-f439-438b-9d96-920d20ddca25"
     },
     "wof:country":"UA",
     "wof:geomhash":"c32693807c1e2fd037c8f4d7911ac4df",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1310676069,
-    "wof:lastmodified":1566593087,
+    "wof:lastmodified":1796066469,
     "wof:name":"Molodava Persha",
     "wof:parent_id":102088585,
     "wof:placetype":"locality",

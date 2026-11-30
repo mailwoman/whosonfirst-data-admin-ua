@@ -26,6 +26,12 @@
     "lbl:bbox":"30.25646,47.36386,30.29646,47.40386",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8178951001542: \"544e4bde-6618-4c99-855f-10d3607fafde\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":688569
+        "gn:id":688569,
+        "ovtr:id":"544e4bde-6618-4c99-855f-10d3607fafde"
     },
     "wof:country":"UA",
     "wof:geomhash":"42b40b1654ba528acacb367bedc3e87d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226208751,
-    "wof:lastmodified":1566594446,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yakimov Yar",
     "wof:parent_id":102088047,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"29.97398,48.33276,30.01398,48.37276",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8092601341301: \"3523ffa6-8d2e-4883-8b9a-269fdf5151f0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -497,7 +503,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":700738
+        "gn:id":700738,
+        "ovtr:id":"3523ffa6-8d2e-4883-8b9a-269fdf5151f0"
     },
     "wof:country":"UA",
     "wof:geomhash":"6d9b3545537cc98e5dffbd6ff35d4cb8",
@@ -511,7 +518,7 @@
         }
     ],
     "wof:id":1360281263,
-    "wof:lastmodified":1566593154,
+    "wof:lastmodified":1796066469,
     "wof:name":"Moshchena",
     "wof:parent_id":102088229,
     "wof:placetype":"locality",

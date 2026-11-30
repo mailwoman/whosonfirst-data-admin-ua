@@ -26,6 +26,12 @@
     "lbl:bbox":"36.14667,47.86333,36.18667,47.90333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8756112165388: \"1beb03f3-7ed9-4b1c-a7da-91f642312e1e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":708855
+        "gn:id":708855,
+        "ovtr:id":"1beb03f3-7ed9-4b1c-a7da-91f642312e1e"
     },
     "wof:country":"UA",
     "wof:geomhash":"39c968b0932343a965c61c2b132b43f6",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1209414315,
-    "wof:lastmodified":1566592437,
+    "wof:lastmodified":1796066469,
     "wof:name":"Harasymivka",
     "wof:parent_id":85633805,
     "wof:placetype":"locality",

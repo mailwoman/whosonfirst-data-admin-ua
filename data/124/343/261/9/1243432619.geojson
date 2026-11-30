@@ -26,6 +26,12 @@
     "lbl:bbox":"31.10437,48.3335,31.14437,48.3735",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8325651145731: \"7c9c7f70-063c-4737-b79a-d3aa01266afe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":699484
+        "gn:id":699484,
+        "ovtr:id":"7c9c7f70-063c-4737-b79a-d3aa01266afe"
     },
     "wof:country":"UA",
     "wof:geomhash":"a5b056d3014adfcc39e80f763d3ef0e8",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243432619,
-    "wof:lastmodified":1566594217,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novo-Lutkovka",
     "wof:parent_id":102088315,
     "wof:placetype":"locality",

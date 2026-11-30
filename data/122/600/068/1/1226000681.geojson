@@ -26,6 +26,12 @@
     "lbl:bbox":"29.5082,49.40164,29.5482,49.44164",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8334926093356: \"6539b485-bfb6-427e-b8e0-cc91105f61a9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":709817
+        "gn:id":709817,
+        "ovtr:id":"6539b485-bfb6-427e-b8e0-cc91105f61a9"
     },
     "wof:country":"UA",
     "wof:geomhash":"d9c06aa9b20edd8c5ba5bd2a6579f0c3",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1226000681,
-    "wof:lastmodified":1566594642,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dolgolevka",
     "wof:parent_id":102088493,
     "wof:placetype":"locality",

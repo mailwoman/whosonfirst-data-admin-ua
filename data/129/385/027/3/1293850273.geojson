@@ -26,6 +26,12 @@
     "lbl:bbox":"29.58684,47.30781,29.62684,47.34781",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8485106982374: \"aa490cbf-04d1-46c9-9282-7b9ec2558d22\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":698315
+        "gn:id":698315,
+        "ovtr:id":"aa490cbf-04d1-46c9-9282-7b9ec2558d22"
     },
     "wof:country":"UA",
     "wof:geomhash":"3cb277dadf3a61f4c953971aec8235b2",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1293850273,
-    "wof:lastmodified":1566591895,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yosypivka",
     "wof:parent_id":102088023,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"29.56586,48.77493,29.60586,48.81493",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8218611571039: \"dc83e061-90a8-4b8d-ae69-d83b7dfdcf55\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":690878
+        "gn:id":690878,
+        "ovtr:id":"dc83e061-90a8-4b8d-ae69-d83b7dfdcf55"
     },
     "wof:country":"UA",
     "wof:geomhash":"7fd8aaebb771d377195f63db86cba7c1",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243410145,
-    "wof:lastmodified":1566594070,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tyshkovka",
     "wof:parent_id":102088325,
     "wof:placetype":"locality",

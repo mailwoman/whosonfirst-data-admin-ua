@@ -26,6 +26,12 @@
     "lbl:bbox":"29.61376,48.11992,29.65376,48.15992",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8775137283617: \"8e3a990d-9079-4104-abc9-a49064480907\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":712345
+        "gn:id":712345,
+        "ovtr:id":"8e3a990d-9079-4104-abc9-a49064480907"
     },
     "wof:country":"UA",
     "wof:geomhash":"e16599ba530f81030cebc1cc92dd34a8",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1243510341,
-    "wof:lastmodified":1566594128,
+    "wof:lastmodified":1796066469,
     "wof:name":"Berezki-Chechel'nitskiye",
     "wof:parent_id":102088163,
     "wof:placetype":"locality",

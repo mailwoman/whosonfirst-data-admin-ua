@@ -26,6 +26,12 @@
     "lbl:bbox":"38.03947,49.43,38.07947,49.47",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8401934777117: \"4864c669-7a4e-47eb-a770-045b90232d24\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9116876
+        "gn:id":9116876,
+        "ovtr:id":"4864c669-7a4e-47eb-a770-045b90232d24"
     },
     "wof:country":"UA",
     "wof:geomhash":"42e06c98a7bf4426f48b67450ff7e3a4",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293460121,
-    "wof:lastmodified":1566591862,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zmiyivka",
     "wof:parent_id":102088909,
     "wof:placetype":"locality",

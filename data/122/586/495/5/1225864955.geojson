@@ -26,6 +26,12 @@
     "lbl:bbox":"35.93827,50.33985,35.97827,50.37985",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8679371115365: \"293f35f8-2f30-40ec-a111-e457577da169\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8639807
+        "gn:id":8639807,
+        "ovtr:id":"293f35f8-2f30-40ec-a111-e457577da169"
     },
     "wof:country":"UA",
     "wof:geomhash":"fcef9eb3228d21a8a2459f43c0d1af24",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1225864955,
-    "wof:lastmodified":1566594509,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tsylyuryky",
     "wof:parent_id":102088947,
     "wof:placetype":"locality",

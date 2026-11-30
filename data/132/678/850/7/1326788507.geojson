@@ -26,6 +26,12 @@
     "lbl:bbox":"29.39494,48.95326,29.43494,48.99326",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8727037479899: \"6fe7ddb3-a45b-4af5-8a78-526bca7ac4dc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":705024
+        "gn:id":705024,
+        "ovtr:id":"6fe7ddb3-a45b-4af5-8a78-526bca7ac4dc"
     },
     "wof:country":"UA",
     "wof:geomhash":"8533222985656e2a60d64ef1043e52d3",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326788507,
-    "wof:lastmodified":1566591215,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kopiyevka",
     "wof:parent_id":102088381,
     "wof:placetype":"locality",

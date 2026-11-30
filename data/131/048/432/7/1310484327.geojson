@@ -26,6 +26,12 @@
     "lbl:bbox":"24.95621,49.93881,24.99621,49.97881",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8925525126218: \"b98e8add-ab76-4d9a-b696-d21cac80a6ba\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":687889
+        "gn:id":687889,
+        "ovtr:id":"b98e8add-ab76-4d9a-b696-d21cac80a6ba"
     },
     "wof:country":"UA",
     "wof:geomhash":"d9ab7caf36da5f9f956479553bc37d98",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310484327,
-    "wof:lastmodified":1566592912,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zagortse",
     "wof:parent_id":102088491,
     "wof:placetype":"locality",

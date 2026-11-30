@@ -26,6 +26,12 @@
     "lbl:bbox":"24.33821,49.31996,24.37821,49.35996",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8692465065696: \"97001ecc-7137-4c9d-8a3d-7a3d08ded3f3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":710839
+        "gn:id":710839,
+        "ovtr:id":"97001ecc-7137-4c9d-8a3d-7a3d08ded3f3"
     },
     "wof:country":"UA",
     "wof:geomhash":"07c1cbc0bb1773f6221037c0753046e7",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209585453,
-    "wof:lastmodified":1566592505,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cheremkhuv",
     "wof:parent_id":85633805,
     "wof:placetype":"locality",

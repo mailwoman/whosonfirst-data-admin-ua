@@ -26,6 +26,12 @@
     "lbl:bbox":"27.48555,49.22262,27.52555,49.26262",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8024285987399: \"529a76af-7e75-45a0-b9eb-c14eff55c8bd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":694528
+        "gn:id":694528,
+        "ovtr:id":"529a76af-7e75-45a0-b9eb-c14eff55c8bd"
     },
     "wof:country":"UA",
     "wof:geomhash":"92ef4026edb036221dc18737e7f2b2f1",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243247421,
-    "wof:lastmodified":1566594075,
+    "wof:lastmodified":1796066469,
     "wof:name":"Senovod",
     "wof:parent_id":102088343,
     "wof:placetype":"locality",

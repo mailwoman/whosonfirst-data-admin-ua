@@ -26,6 +26,12 @@
     "lbl:bbox":"29.73391,48.05377,29.77391,48.09377",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8546302660983: \"02ccf829-54cb-4035-bbbc-733fdf41279a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":693970
+        "gn:id":693970,
+        "ovtr:id":"02ccf829-54cb-4035-bbbc-733fdf41279a"
     },
     "wof:country":"UA",
     "wof:geomhash":"b0e040ed923c0e0763b0d1ecf3913ee3",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1276620423,
-    "wof:lastmodified":1566592312,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shlyakhovoye",
     "wof:parent_id":102088151,
     "wof:placetype":"locality",

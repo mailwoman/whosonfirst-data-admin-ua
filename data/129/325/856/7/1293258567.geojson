@@ -26,6 +26,12 @@
     "lbl:bbox":"29.50626,47.99304,29.54626,48.03304",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8898058643793: \"eef0f278-2dc5-4f26-ab28-ae66ea284190\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":703162
+        "gn:id":703162,
+        "ovtr:id":"eef0f278-2dc5-4f26-ab28-ae66ea284190"
     },
     "wof:country":"UA",
     "wof:geomhash":"6c882e7bad6d552cc85e39df89dc7595",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293258567,
-    "wof:lastmodified":1566591918,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lesnichevka",
     "wof:parent_id":102088151,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"24.46716,49.46403,24.50716,49.50403",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8304846614615: \"1e468a6c-f498-458b-ba5b-50c8621aab0f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":688583
+        "gn:id":688583,
+        "ovtr:id":"1e468a6c-f498-458b-ba5b-50c8621aab0f"
     },
     "wof:country":"UA",
     "wof:geomhash":"c55fef9ed47b8a7e954b5e434de0a6fb",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209837023,
-    "wof:lastmodified":1566592426,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yakhlush",
     "wof:parent_id":102088281,
     "wof:placetype":"locality",

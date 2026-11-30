@@ -26,6 +26,12 @@
     "lbl:bbox":"31.00063,51.68061,31.04063,51.72061",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8264957245898: \"333e4510-0f55-4fce-a0ab-069041be2135\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":712168
+        "gn:id":712168,
+        "ovtr:id":"333e4510-0f55-4fce-a0ab-069041be2135"
     },
     "wof:country":"UA",
     "wof:geomhash":"81128d6f502d99a8be420a8bcca71e5f",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1242590293,
-    "wof:lastmodified":1566594045,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bykhal'tsokhivka",
     "wof:parent_id":102088999,
     "wof:placetype":"locality",

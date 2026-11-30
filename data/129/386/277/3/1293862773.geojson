@@ -26,6 +26,12 @@
     "lbl:bbox":"30.9568,49.89853,30.9968,49.93853",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8069169879047: \"f862eac5-51db-4b08-8391-ab10923228eb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":690151
+        "gn:id":690151,
+        "ovtr:id":"f862eac5-51db-4b08-8391-ab10923228eb"
     },
     "wof:country":"UA",
     "wof:geomhash":"13d7e332e96df60b055e855b0cb9dd0a",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293862773,
-    "wof:lastmodified":1566592065,
+    "wof:lastmodified":1796066469,
     "wof:name":"Velikiye Pritski",
     "wof:parent_id":102088663,
     "wof:placetype":"locality",

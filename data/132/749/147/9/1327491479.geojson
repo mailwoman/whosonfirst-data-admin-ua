@@ -26,6 +26,12 @@
     "lbl:bbox":"29.59026,48.72711,29.63026,48.76711",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8128131240842: \"662da38a-9cb3-4dca-b84c-b0352e5e28f3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":707967
+        "gn:id":707967,
+        "ovtr:id":"662da38a-9cb3-4dca-b84c-b0352e5e28f3"
     },
     "wof:country":"UA",
     "wof:geomhash":"3d4fa9a1d41a8dd95d3f017546bb3f06",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1327491479,
-    "wof:lastmodified":1566591172,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gruz'kov",
     "wof:parent_id":102088325,
     "wof:placetype":"locality",

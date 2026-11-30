@@ -26,6 +26,12 @@
     "lbl:bbox":"25.63101,48.63029,25.67101,48.67029",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8314379180059: \"be7615a0-5f1d-45ee-aa53-940daf7c2c07\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":688748
+        "gn:id":688748,
+        "ovtr:id":"be7615a0-5f1d-45ee-aa53-940daf7c2c07"
     },
     "wof:country":"UA",
     "wof:geomhash":"d57ecb090393a0b6b789f2abd9e674ec",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1209722439,
-    "wof:lastmodified":1566592600,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vymushuv",
     "wof:parent_id":102088111,
     "wof:placetype":"locality",

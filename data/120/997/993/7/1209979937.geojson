@@ -26,6 +26,12 @@
     "lbl:bbox":"29.83156,46.19162,29.87156,46.23162",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8638132440675: \"b0da21c1-bf41-4603-9fd8-58f0e8c2cc05\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":863682
+        "gn:id":863682,
+        "ovtr:id":"b0da21c1-bf41-4603-9fd8-58f0e8c2cc05"
     },
     "wof:country":"UA",
     "wof:geomhash":"b1cfce8746d384f37cf3cd85211ca2a1",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1209979937,
-    "wof:lastmodified":1566592403,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kamyshivka Persha",
     "wof:parent_id":102087941,
     "wof:placetype":"locality",

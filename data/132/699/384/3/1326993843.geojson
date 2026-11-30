@@ -26,6 +26,12 @@
     "lbl:bbox":"31.51522,47.62941,31.55522,47.66941",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8218585342081: \"63abf0b3-4676-45b7-a7b0-406867654515\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":693237
+        "gn:id":693237,
+        "ovtr:id":"63abf0b3-4676-45b7-a7b0-406867654515"
     },
     "wof:country":"UA",
     "wof:geomhash":"9769bfc38dd1477a5bb49c612f365166",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326993843,
-    "wof:lastmodified":1566591239,
+    "wof:lastmodified":1796066469,
     "wof:name":"Soldatskoye",
     "wof:parent_id":1108815677,
     "wof:placetype":"locality",

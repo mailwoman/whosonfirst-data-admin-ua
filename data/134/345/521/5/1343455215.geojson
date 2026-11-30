@@ -26,6 +26,12 @@
     "lbl:bbox":"35.34623,49.94763,35.38623,49.98763",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8053637817997: \"cd3fd310-172e-4a35-bf58-72743672bf64\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":710508
+        "gn:id":710508,
+        "ovtr:id":"cd3fd310-172e-4a35-bf58-72743672bf64"
     },
     "wof:country":"UA",
     "wof:geomhash":"a7eec24432857f0b3dac65956e4d2819",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1343455215,
-    "wof:lastmodified":1566591724,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chervonyy Prapor",
     "wof:parent_id":1108815731,
     "wof:placetype":"locality",

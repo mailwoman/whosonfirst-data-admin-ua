@@ -26,6 +26,12 @@
     "lbl:bbox":"24.35135,49.22201,24.39135,49.26201",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8450444826842: \"259ef3d4-0037-4106-8c57-847b09346878\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":687015
+        "gn:id":687015,
+        "ovtr:id":"259ef3d4-0037-4106-8c57-847b09346878"
     },
     "wof:country":"UA",
     "wof:geomhash":"6c069aa59c724f4d9758e0ca36f120ea",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310493503,
-    "wof:lastmodified":1566592924,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zhuravenko",
     "wof:parent_id":102088281,
     "wof:placetype":"locality",

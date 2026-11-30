@@ -26,6 +26,12 @@
     "lbl:bbox":"31.87347,47.46781,31.91347,47.50781",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8897967688143: \"4838f01d-f022-46a9-963c-7fe309bb1fd8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":709365
+        "gn:id":709365,
+        "ovtr:id":"4838f01d-f022-46a9-963c-7fe309bb1fd8"
     },
     "wof:country":"UA",
     "wof:geomhash":"9ddf14bd0e623a1bbfa110cae6de77b4",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1209779429,
-    "wof:lastmodified":1566592425,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dymovskoye",
     "wof:parent_id":102088105,
     "wof:placetype":"locality",

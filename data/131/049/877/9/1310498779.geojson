@@ -26,6 +26,12 @@
     "lbl:bbox":"24.74996,49.35867,24.78996,49.39867",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8002652662708: \"24715b28-2e48-43ad-a489-229b3d894ab8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":702828
+        "gn:id":702828,
+        "ovtr:id":"24715b28-2e48-43ad-a489-229b3d894ab8"
     },
     "wof:country":"UA",
     "wof:geomhash":"c0dbeb7d900b15b4cf6df1dc1950c64c",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1310498779,
-    "wof:lastmodified":1566592924,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lopushna",
     "wof:parent_id":102088281,
     "wof:placetype":"locality",

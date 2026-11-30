@@ -26,6 +26,12 @@
     "lbl:bbox":"35.41876,47.68345,35.45876,47.72345",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8502201885575: \"db8ed522-9488-419d-a21a-23b2af7d599e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":688079
+        "gn:id":688079,
+        "ovtr:id":"db8ed522-9488-419d-a21a-23b2af7d599e"
     },
     "wof:country":"UA",
     "wof:geomhash":"16ab7736c2cecd75426b05ea610f07d3",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1293937699,
-    "wof:lastmodified":1566591960,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yul'yivka",
     "wof:parent_id":1108815653,
     "wof:placetype":"locality",

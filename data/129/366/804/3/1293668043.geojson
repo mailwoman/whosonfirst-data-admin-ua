@@ -26,6 +26,12 @@
     "lbl:bbox":"30.83629,49.46843,30.87629,49.50843",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8847082036430: \"9991a481-02eb-4412-81b0-40623ae2965e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":688303
+        "gn:id":688303,
+        "ovtr:id":"9991a481-02eb-4412-81b0-40623ae2965e"
     },
     "wof:country":"UA",
     "wof:geomhash":"f7e7c3014281c1afcf7698aaa54b9896",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293668043,
-    "wof:lastmodified":1566591926,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yatsuki",
     "wof:parent_id":102088563,
     "wof:placetype":"locality",

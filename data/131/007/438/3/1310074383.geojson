@@ -26,6 +26,12 @@
     "lbl:bbox":"26.0192,49.98907,26.0592,50.02907",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8117676973105: \"986f81c8-339c-44ca-88a2-04457b3ecf27\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":701969
+        "gn:id":701969,
+        "ovtr:id":"986f81c8-339c-44ca-88a2-04457b3ecf27"
     },
     "wof:country":"UA",
     "wof:geomhash":"454bfaeb702091ad38043e29355a1a85",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310074383,
-    "wof:lastmodified":1566592946,
+    "wof:lastmodified":1796066469,
     "wof:name":"Malyye Zagaytsy",
     "wof:parent_id":102088517,
     "wof:placetype":"locality",

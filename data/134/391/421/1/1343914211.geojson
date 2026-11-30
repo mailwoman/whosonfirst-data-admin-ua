@@ -26,6 +26,12 @@
     "lbl:bbox":"26.08681,49.22383,26.12681,49.26383",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8736804063163: \"2b1da853-73df-4c12-9541-5d1cf3929358\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":702003
+        "gn:id":702003,
+        "ovtr:id":"2b1da853-73df-4c12-9541-5d1cf3929358"
     },
     "wof:country":"UA",
     "wof:geomhash":"c0577cfec5745bfe1a0d3889333dc9a9",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343914211,
-    "wof:lastmodified":1566591488,
+    "wof:lastmodified":1796066469,
     "wof:name":"Malyye Borki",
     "wof:parent_id":102088299,
     "wof:placetype":"locality",

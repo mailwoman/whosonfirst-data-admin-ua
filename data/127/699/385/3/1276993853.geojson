@@ -26,6 +26,12 @@
     "lbl:bbox":"33.01667,52.26222,33.05667,52.30222",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8033335895850: \"4457e733-98bf-442c-b90e-63f7f0339d49\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":704227
+        "gn:id":704227,
+        "ovtr:id":"4457e733-98bf-442c-b90e-63f7f0339d49"
     },
     "wof:country":"UA",
     "wof:geomhash":"069da445a32d6515495c03133ad1ea23",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1276993853,
-    "wof:lastmodified":1566592284,
+    "wof:lastmodified":1796066469,
     "wof:name":"Krasnyy Khuhir",
     "wof:parent_id":102089027,
     "wof:placetype":"locality",

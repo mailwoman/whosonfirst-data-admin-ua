@@ -26,6 +26,12 @@
     "lbl:bbox":"24.75099,49.96207,24.79099,50.00207",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8249615996625: \"0f20dd19-6ed3-4476-8cce-58189a233f00\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":713375
+        "gn:id":713375,
+        "ovtr:id":"0f20dd19-6ed3-4476-8cce-58189a233f00"
     },
     "wof:country":"UA",
     "wof:geomhash":"0e717a58121680aac0e7800bf12958f8",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343940459,
-    "wof:lastmodified":1566591672,
+    "wof:lastmodified":1796066469,
     "wof:name":"Angeluvka",
     "wof:parent_id":102088435,
     "wof:placetype":"locality",

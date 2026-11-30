@@ -26,6 +26,12 @@
     "lbl:bbox":"28.02338,49.9976,28.06338,50.0376",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8358723618719: \"2d9f31b1-b734-4a30-95ae-49557cb59e39\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":709664
+        "gn:id":709664,
+        "ovtr:id":"2d9f31b1-b734-4a30-95ae-49557cb59e39"
     },
     "wof:country":"UA",
     "wof:geomhash":"41eccdb1f3927884c9cf950841d1e815",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293243461,
-    "wof:lastmodified":1566591883,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dovbyshi",
     "wof:parent_id":102088561,
     "wof:placetype":"locality",

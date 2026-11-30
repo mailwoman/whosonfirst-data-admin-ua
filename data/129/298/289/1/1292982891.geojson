@@ -26,6 +26,12 @@
     "lbl:bbox":"30.77685,47.82735,30.81685,47.86735",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8273636178231: \"b19cb62b-5008-4227-8114-47da08bf0922\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":692745
+        "gn:id":692745,
+        "ovtr:id":"b19cb62b-5008-4227-8114-47da08bf0922"
     },
     "wof:country":"UA",
     "wof:geomhash":"518c90e60d111ffce8cb0cc9b11d95dc",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1292982891,
-    "wof:lastmodified":1566591977,
+    "wof:lastmodified":1796066469,
     "wof:name":"Staryye Koshary",
     "wof:parent_id":1108815681,
     "wof:placetype":"locality",

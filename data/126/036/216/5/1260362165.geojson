@@ -26,6 +26,12 @@
     "lbl:bbox":"24.14137,49.84695,24.18137,49.88695",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8281018802399: \"657da053-3393-48f3-b11f-be5406799f6f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":706979
+        "gn:id":706979,
+        "ovtr:id":"657da053-3393-48f3-b11f-be5406799f6f"
     },
     "wof:country":"UA",
     "wof:geomhash":"c4c2e3c331c164ce8b63d06219830b46",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260362165,
-    "wof:lastmodified":1566592734,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kamenopol'",
     "wof:parent_id":102088357,
     "wof:placetype":"locality",

@@ -15,6 +15,12 @@
     "lbl:longitude":25.833098,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8305294419930: \"43da4280-6930-4202-8c52-00c8d2143919\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":48.055963,
     "mps:longitude":25.833098,
     "mz:hierarchy_label":1,
@@ -63,6 +69,7 @@
     "wof:concordances":{
         "gn:id":829762,
         "gp:id":920962,
+        "ovtr:id":"43da4280-6930-4202-8c52-00c8d2143919",
         "qs_pg:id":1,
         "wd:id":"Q12158999"
     },
@@ -81,7 +88,7 @@
         }
     ],
     "wof:id":101859467,
-    "wof:lastmodified":1582349251,
+    "wof:lastmodified":1796066469,
     "wof:name":"\u0421\u0443\u0447\u0435\u0432\u0435\u043d\u0438",
     "wof:parent_id":102088031,
     "wof:placetype":"locality",

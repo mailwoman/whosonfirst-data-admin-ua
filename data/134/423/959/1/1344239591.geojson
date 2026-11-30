@@ -27,6 +27,12 @@
     "lbl:bbox":"24.69177,49.74715,24.73177,49.78715",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8693943416355: \"1e9fa5d7-3738-4e9a-b14b-4c784b4e57bf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":708603
+        "gn:id":708603,
+        "ovtr:id":"1e9fa5d7-3738-4e9a-b14b-4c784b4e57bf"
     },
     "wof:country":"UA",
     "wof:geomhash":"0c0881c1e1b98dba0809cce1a65e90dc",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1344239591,
-    "wof:lastmodified":1566591564,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gologirky",
     "wof:parent_id":102088393,
     "wof:placetype":"locality",

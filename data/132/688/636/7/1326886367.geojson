@@ -26,6 +26,12 @@
     "lbl:bbox":"27.68282,48.75189,27.72282,48.79189",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8312321682897: \"f83210ad-3de3-4ef4-ab8a-f21a5b53544f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":704653
+        "gn:id":704653,
+        "ovtr:id":"f83210ad-3de3-4ef4-ab8a-f21a5b53544f"
     },
     "wof:country":"UA",
     "wof:geomhash":"3f8b8a6d5ec4bdec0a297d3b2bfce95f",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326886367,
-    "wof:lastmodified":1566591102,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kotyuzhany",
     "wof:parent_id":102088231,
     "wof:placetype":"locality",

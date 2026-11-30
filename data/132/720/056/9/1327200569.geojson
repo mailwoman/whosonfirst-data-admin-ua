@@ -26,6 +26,12 @@
     "lbl:bbox":"29.3375,50.28013,29.3775,50.32013",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8623713409705: \"e300d913-36c9-4f84-96f6-ab656149851c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":696212
+        "gn:id":696212,
+        "ovtr:id":"e300d913-36c9-4f84-96f6-ab656149851c"
     },
     "wof:country":"UA",
     "wof:geomhash":"385d18e1413a1b2ba64b50e4c9b263d3",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1327200569,
-    "wof:lastmodified":1566591307,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pryvorittya",
     "wof:parent_id":102088675,
     "wof:placetype":"locality",

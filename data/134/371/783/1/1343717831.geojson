@@ -26,6 +26,12 @@
     "lbl:bbox":"28.13681,49.46112,28.17681,49.50112",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8041292178696: \"b34e9bb4-a4c2-44a4-a10c-ab827bcca733\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":713708
+        "gn:id":713708,
+        "ovtr:id":"b34e9bb4-a4c2-44a4-a10c-ab827bcca733"
     },
     "wof:country":"UA",
     "wof:geomhash":"9beb2fbedb29e4537f0d34c15e7c32c0",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343717831,
-    "wof:lastmodified":1566591605,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aleksandrivka",
     "wof:parent_id":102088419,
     "wof:placetype":"locality",

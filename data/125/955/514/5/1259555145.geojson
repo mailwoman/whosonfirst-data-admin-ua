@@ -26,6 +26,12 @@
     "lbl:bbox":"31.61651,48.07488,31.65651,48.11488",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8276095314116: \"9f42cb34-ad51-427b-a42c-3192bf94703a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":688197
+        "gn:id":688197,
+        "ovtr:id":"9f42cb34-ad51-427b-a42c-3192bf94703a"
     },
     "wof:country":"UA",
     "wof:geomhash":"0011db3e97b60c760dfb2cc9bd6f11e0",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1259555145,
-    "wof:lastmodified":1566594262,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yelisavetovka",
     "wof:parent_id":102088217,
     "wof:placetype":"locality",

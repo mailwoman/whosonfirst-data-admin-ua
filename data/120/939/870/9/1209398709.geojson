@@ -26,6 +26,12 @@
     "lbl:bbox":"27.19948,48.68873,27.23948,48.72873",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8081022995245: \"832fa6fe-f0dd-49ba-96fc-392fb01ef440\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":697215
+        "gn:id":697215,
+        "ovtr:id":"832fa6fe-f0dd-49ba-96fc-392fb01ef440"
     },
     "wof:country":"UA",
     "wof:geomhash":"5a357cceaaa02550abc041482692355a",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209398709,
-    "wof:lastmodified":1566592381,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pilipy-Khrebtiyevskiye",
     "wof:parent_id":85633805,
     "wof:placetype":"locality",

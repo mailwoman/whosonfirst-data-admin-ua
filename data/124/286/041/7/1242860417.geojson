@@ -26,6 +26,12 @@
     "lbl:bbox":"30.95525,49.46844,30.99525,49.50844",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8373696865615: \"292e9f60-6cc8-4807-b3f8-9977604ad70d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":712115
+        "gn:id":712115,
+        "ovtr:id":"292e9f60-6cc8-4807-b3f8-9977604ad70d"
     },
     "wof:country":"UA",
     "wof:geomhash":"df3e178f39ac03da56717a0959c4fb4c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242860417,
-    "wof:lastmodified":1566594025,
+    "wof:lastmodified":1796066469,
     "wof:name":"Biyevtsy",
     "wof:parent_id":102088563,
     "wof:placetype":"locality",

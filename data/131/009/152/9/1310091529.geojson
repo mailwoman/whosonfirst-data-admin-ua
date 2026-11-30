@@ -26,6 +26,12 @@
     "lbl:bbox":"29.78303,49.45427,29.82303,49.49427",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8473876018711: \"feb2e6dd-de8d-470b-8e1c-aca65ac10369\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":708338
+        "gn:id":708338,
+        "ovtr:id":"feb2e6dd-de8d-470b-8e1c-aca65ac10369"
     },
     "wof:country":"UA",
     "wof:geomhash":"64c7f860f6c048d61bd5aeafd67ece5b",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310091529,
-    "wof:lastmodified":1566592957,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gorodishche Kosovskoye",
     "wof:parent_id":102088511,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"27.74801,49.31737,27.78801,49.35737",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8422369961364: \"5434d4d7-c1aa-49fa-8a80-2d4c861175bc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":712639
+        "gn:id":712639,
+        "ovtr:id":"5434d4d7-c1aa-49fa-8a80-2d4c861175bc"
     },
     "wof:country":"UA",
     "wof:geomhash":"17ebe7315f504c2b14064ce5eb98d055",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209604397,
-    "wof:lastmodified":1566592508,
+    "wof:lastmodified":1796066469,
     "wof:name":"Beletskoye",
     "wof:parent_id":85633805,
     "wof:placetype":"locality",

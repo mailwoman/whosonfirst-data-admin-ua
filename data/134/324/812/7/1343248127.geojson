@@ -26,6 +26,12 @@
     "lbl:bbox":"30.06598,49.57075,30.10598,49.61075",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8380362026183: \"0475cdfd-afc9-40f7-98e5-c5b4a75007a4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":691956
+        "gn:id":691956,
+        "ovtr:id":"0475cdfd-afc9-40f7-98e5-c5b4a75007a4"
     },
     "wof:country":"UA",
     "wof:geomhash":"e55383510549841fdb1c99b68addb9b7",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343248127,
-    "wof:lastmodified":1566591594,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tadiyevka",
     "wof:parent_id":102088511,
     "wof:placetype":"locality",

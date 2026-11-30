@@ -26,6 +26,12 @@
     "lbl:bbox":"27.47208,49.13458,27.51208,49.17458",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8439284226110: \"8c7226dd-860f-4311-af5c-6dd838c50f2c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":694255
+        "gn:id":694255,
+        "ovtr:id":"8c7226dd-860f-4311-af5c-6dd838c50f2c"
     },
     "wof:country":"UA",
     "wof:geomhash":"642a37a9045333a1a78cd0fcce5cb94d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1292990015,
-    "wof:lastmodified":1566591998,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sheintsy",
     "wof:parent_id":102088343,
     "wof:placetype":"locality",

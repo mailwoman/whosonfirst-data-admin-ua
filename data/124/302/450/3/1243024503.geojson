@@ -26,6 +26,12 @@
     "lbl:bbox":"25.53716,49.82093,25.57716,49.86093",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8997117793194: \"a2da09e8-6041-4ba1-bddf-086127a9fa08\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":692762
+        "gn:id":692762,
+        "ovtr:id":"a2da09e8-6041-4ba1-bddf-086127a9fa08"
     },
     "wof:country":"UA",
     "wof:geomhash":"1eb3c1e32fec07e68b832a81a76a8a95",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1243024503,
-    "wof:lastmodified":1566594145,
+    "wof:lastmodified":1796066469,
     "wof:name":"Staryy Aleksinets",
     "wof:parent_id":102088483,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"30.42721,48.44448,30.46721,48.48448",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8450738839864: \"2767d9cc-91ac-4cca-b322-b5e513271ccc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":689963
+        "gn:id":689963,
+        "ovtr:id":"2767d9cc-91ac-4cca-b322-b5e513271ccc"
     },
     "wof:country":"UA",
     "wof:geomhash":"e26305016a7de2a4017e5fb3ce355a29",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343757721,
-    "wof:lastmodified":1566591745,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verbovoye",
     "wof:parent_id":102088275,
     "wof:placetype":"locality",

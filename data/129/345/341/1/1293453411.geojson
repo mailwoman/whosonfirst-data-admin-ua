@@ -26,6 +26,12 @@
     "lbl:bbox":"30.71129,47.64201,30.75129,47.68201",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8040773907601: \"357fb527-423f-4fba-96d8-d911a5edd7ad\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":699702
+        "gn:id":699702,
+        "ovtr:id":"357fb527-423f-4fba-96d8-d911a5edd7ad"
     },
     "wof:country":"UA",
     "wof:geomhash":"48f0add336724f5e3d01a069e2321fbb",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293453411,
-    "wof:lastmodified":1566592025,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novo-Alekseyevka",
     "wof:parent_id":102088117,
     "wof:placetype":"locality",

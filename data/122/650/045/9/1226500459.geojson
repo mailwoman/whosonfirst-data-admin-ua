@@ -26,6 +26,12 @@
     "lbl:bbox":"29.48113,49.50561,29.52113,49.54561",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8737557745991: \"2ef7ebd3-1907-42aa-90bd-24eafe2e1cbd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":693675
+        "gn:id":693675,
+        "ovtr:id":"2ef7ebd3-1907-42aa-90bd-24eafe2e1cbd"
     },
     "wof:country":"UA",
     "wof:geomhash":"0c0e3c84765bdb5ecab79741d11e36a1",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226500459,
-    "wof:lastmodified":1566594506,
+    "wof:lastmodified":1796066469,
     "wof:name":"Skibitsy",
     "wof:parent_id":102088493,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"31.76333,48.68,31.80333,48.72",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8457178076554: \"f5e96fad-eb55-4258-8786-e39e491d4d1b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":701652
+        "gn:id":701652,
+        "ovtr:id":"f5e96fad-eb55-4258-8786-e39e491d4d1b"
     },
     "wof:country":"UA",
     "wof:geomhash":"ced1372c15cf6324a84c805ad7913a3d",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343549535,
-    "wof:lastmodified":1566591501,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lobrina",
     "wof:parent_id":102088427,
     "wof:placetype":"locality",

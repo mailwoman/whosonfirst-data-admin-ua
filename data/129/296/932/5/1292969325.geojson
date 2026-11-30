@@ -26,6 +26,12 @@
     "lbl:bbox":"29.08351,48.78231,29.12351,48.82231",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8729314593347: \"1d6cbab3-e5f6-4507-bc92-c7b679a11566\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":713255
+        "gn:id":713255,
+        "ovtr:id":"1d6cbab3-e5f6-4507-bc92-c7b679a11566"
     },
     "wof:country":"UA",
     "wof:geomhash":"d8858d73e4fadb7c066fb12d8c2589ad",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1292969325,
-    "wof:lastmodified":1566591983,
+    "wof:lastmodified":1796066469,
     "wof:name":"Antsypolovka",
     "wof:parent_id":102088351,
     "wof:placetype":"locality",

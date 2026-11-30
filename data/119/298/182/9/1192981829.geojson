@@ -26,6 +26,12 @@
     "lbl:bbox":"29.89819,48.02319,29.93819,48.06319",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8653668284625: \"2c2a54dc-b5d1-4fae-a938-46db8fd72207\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -63,7 +69,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":698312
+        "gn:id":698312,
+        "ovtr:id":"2c2a54dc-b5d1-4fae-a938-46db8fd72207"
     },
     "wof:country":"UA",
     "wof:geomhash":"e2420dced0bf1ad066933525745aa356",
@@ -77,7 +84,7 @@
         }
     ],
     "wof:id":1192981829,
-    "wof:lastmodified":1566592668,
+    "wof:lastmodified":1796066469,
     "wof:name":"Osipovka",
     "wof:parent_id":102088165,
     "wof:placetype":"locality",

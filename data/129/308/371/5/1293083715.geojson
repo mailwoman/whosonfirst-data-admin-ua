@@ -26,6 +26,12 @@
     "lbl:bbox":"23.31469,49.69243,23.35469,49.73243",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8252598937005: \"3d2274fe-73db-4258-8500-cc60212f40ad\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":694199
+        "gn:id":694199,
+        "ovtr:id":"3d2274fe-73db-4258-8500-cc60212f40ad"
     },
     "wof:country":"UA",
     "wof:geomhash":"155acaa9a9ba4cbaf83897d1cbffb105",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293083715,
-    "wof:lastmodified":1566591831,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shesherovichi",
     "wof:parent_id":102088333,
     "wof:placetype":"locality",

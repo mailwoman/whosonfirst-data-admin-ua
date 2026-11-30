@@ -26,6 +26,12 @@
     "lbl:bbox":"37.68826,49.10363,37.72826,49.14363",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8738078674683: \"4e451430-923a-4afd-9a7a-812adc4d7b03\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":692999
+        "gn:id":692999,
+        "ovtr:id":"4e451430-923a-4afd-9a7a-812adc4d7b03"
     },
     "wof:country":"UA",
     "wof:geomhash":"b56d068d53890ddc39129c073168413d",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1242969103,
-    "wof:lastmodified":1566594173,
+    "wof:lastmodified":1796066469,
     "wof:name":"Serednye",
     "wof:parent_id":1108815627,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"22.9031,49.6953,22.9431,49.7353",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8480112543815: \"c6056d85-7051-4462-b291-817f732af604\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":690879
+        "gn:id":690879,
+        "ovtr:id":"c6056d85-7051-4462-b291-817f732af604"
     },
     "wof:country":"UA",
     "wof:geomhash":"4b41bae2e48bc7dd15177c42b8124096",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1309975829,
-    "wof:lastmodified":1566593799,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tyshkovichi",
     "wof:parent_id":102088333,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"24.58681,49.1551,24.62681,49.1951",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8853316007926: \"628a94ab-b53f-444c-be8f-9b2bb0a887da\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":697625
+        "gn:id":697625,
+        "ovtr:id":"628a94ab-b53f-444c-be8f-9b2bb0a887da"
     },
     "wof:country":"UA",
     "wof:geomhash":"47673b29f45b9a6353a2fe682839587e",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242674983,
-    "wof:lastmodified":1566594054,
+    "wof:lastmodified":1796066469,
     "wof:name":"Perlovtse",
     "wof:parent_id":102088223,
     "wof:placetype":"locality",

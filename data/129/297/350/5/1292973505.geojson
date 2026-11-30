@@ -26,6 +26,12 @@
     "lbl:bbox":"23.29767,49.6742,23.33767,49.7142",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8592528797345: \"87b4909a-0dab-4e64-9b48-7191f7dc30d7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":701981
+        "gn:id":701981,
+        "ovtr:id":"87b4909a-0dab-4e64-9b48-7191f7dc30d7"
     },
     "wof:country":"UA",
     "wof:geomhash":"0b4f6c2a5e929c10212dfabad4e8d177",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1292973505,
-    "wof:lastmodified":1566591995,
+    "wof:lastmodified":1796066469,
     "wof:name":"Malyye Mokryany",
     "wof:parent_id":102088333,
     "wof:placetype":"locality",

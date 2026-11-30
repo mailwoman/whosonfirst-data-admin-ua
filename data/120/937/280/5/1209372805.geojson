@@ -26,6 +26,12 @@
     "lbl:bbox":"29.32028,48.65486,29.36028,48.69486",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8951358656423: \"49f5a1ef-8ff5-49c8-8b75-374ea42fbe11\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":703426
+        "gn:id":703426,
+        "ovtr:id":"49f5a1ef-8ff5-49c8-8b75-374ea42fbe11"
     },
     "wof:country":"UA",
     "wof:geomhash":"b455bde9c5cf8618a7b38f90be095469",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209372805,
-    "wof:lastmodified":1566592396,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ladyzhinskiye Khutora",
     "wof:parent_id":85633805,
     "wof:placetype":"locality",

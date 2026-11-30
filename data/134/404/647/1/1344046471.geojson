@@ -26,6 +26,12 @@
     "lbl:bbox":"26.39026,49.54693,26.43026,49.58693",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8145622678361: \"355cd0d0-a648-4ec8-a28d-bfafc02f6c29\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":695075
+        "gn:id":695075,
+        "ovtr:id":"355cd0d0-a648-4ec8-a28d-bfafc02f6c29"
     },
     "wof:country":"UA",
     "wof:geomhash":"7bc81d20ceabb55d6b45562888c1a5f5",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1344046471,
-    "wof:lastmodified":1566591716,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ryabiyevka",
     "wof:parent_id":102088397,
     "wof:placetype":"locality",

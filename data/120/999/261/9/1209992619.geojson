@@ -26,6 +26,12 @@
     "lbl:bbox":"30.35389,47.76279,30.39389,47.80279",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8083303905771: \"bb9efa09-e41f-4c97-b559-83453c6d1f35\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":713765
+        "gn:id":713765,
+        "ovtr:id":"bb9efa09-e41f-4c97-b559-83453c6d1f35"
     },
     "wof:country":"UA",
     "wof:geomhash":"878ed08debbc9cb74d8d9ce285e9f45d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209992619,
-    "wof:lastmodified":1566592412,
+    "wof:lastmodified":1796066469,
     "wof:name":"Agaf'yevka",
     "wof:parent_id":102088121,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"30.45426,47.14807,30.49426,47.18807",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8009036534706: \"2d0163e8-76cf-4948-821d-1389544243ad\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":688246
+        "gn:id":688246,
+        "ovtr:id":"2d0163e8-76cf-4948-821d-1389544243ad"
     },
     "wof:country":"UA",
     "wof:geomhash":"6e1193d415831aa41578d5eb3c1b25eb",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326796969,
-    "wof:lastmodified":1566591224,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yekaterino-Platonovka",
     "wof:parent_id":102088047,
     "wof:placetype":"locality",

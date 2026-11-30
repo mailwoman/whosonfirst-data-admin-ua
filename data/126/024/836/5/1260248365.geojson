@@ -26,6 +26,12 @@
     "lbl:bbox":"30.35262,46.77094,30.39262,46.81094",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8483289893280: \"20fb1ba5-c001-4423-828b-46d4eb94cc01\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":688135
+        "gn:id":688135,
+        "ovtr:id":"20fb1ba5-c001-4423-828b-46d4eb94cc01"
     },
     "wof:country":"UA",
     "wof:geomhash":"a8877ddcee0ea1775a1b514049ea437e",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1260248365,
-    "wof:lastmodified":1566592699,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yeremiyivka",
     "wof:parent_id":102087985,
     "wof:placetype":"locality",

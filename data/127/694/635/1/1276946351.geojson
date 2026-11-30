@@ -26,6 +26,12 @@
     "lbl:bbox":"25.66992,49.22386,25.70992,49.26386",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8212565778595: \"91f86f99-edfc-495b-b959-09ea47d38958\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":696973
+        "gn:id":696973,
+        "ovtr:id":"91f86f99-edfc-495b-b959-09ea47d38958"
     },
     "wof:country":"UA",
     "wof:geomhash":"a59518952821736d7f72495ee5b8f8cb",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1276946351,
-    "wof:lastmodified":1566592167,
+    "wof:lastmodified":1796066469,
     "wof:name":"Podgaychiki",
     "wof:parent_id":102088293,
     "wof:placetype":"locality",

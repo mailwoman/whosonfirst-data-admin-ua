@@ -26,6 +26,12 @@
     "lbl:bbox":"30.42443,46.84502,30.46443,46.88502",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8964085482256: \"e4be89cd-b4e4-49e2-9f0f-d37746e4d376\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":712038
+        "gn:id":712038,
+        "ovtr:id":"e4be89cd-b4e4-49e2-9f0f-d37746e4d376"
     },
     "wof:country":"UA",
     "wof:geomhash":"e2e1b97be0e7af5af8e8598f9afb04e3",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1309688341,
-    "wof:lastmodified":1566593839,
+    "wof:lastmodified":1796066469,
     "wof:name":"Blonskoye",
     "wof:parent_id":102087997,
     "wof:placetype":"locality",

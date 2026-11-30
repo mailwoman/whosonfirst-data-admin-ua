@@ -26,6 +26,12 @@
     "lbl:bbox":"31.38347,49.55475,31.42347,49.59475",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8961582134736: \"f172f097-b6b5-4d6c-996d-0b6f404bd151\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":708386
+        "gn:id":708386,
+        "ovtr:id":"f172f097-b6b5-4d6c-996d-0b6f404bd151"
     },
     "wof:country":"UA",
     "wof:geomhash":"0a79e6c1e946d30c776ceb154529454c",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1344160331,
-    "wof:lastmodified":1566591696,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gorobiyevka",
     "wof:parent_id":102088661,
     "wof:placetype":"locality",

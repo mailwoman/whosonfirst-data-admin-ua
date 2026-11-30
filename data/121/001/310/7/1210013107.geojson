@@ -26,6 +26,12 @@
     "lbl:bbox":"35.81792,49.9924,35.85792,50.0324",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8867210136531: \"024d7278-69fc-437e-9771-5fde55ca0ea6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":712192
+        "gn:id":712192,
+        "ovtr:id":"024d7278-69fc-437e-9771-5fde55ca0ea6"
     },
     "wof:country":"UA",
     "wof:geomhash":"a532a612e25a3f3ba0d1fdab7b278e9d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1210013107,
-    "wof:lastmodified":1566592608,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bezrukov",
     "wof:parent_id":102088945,
     "wof:placetype":"locality",

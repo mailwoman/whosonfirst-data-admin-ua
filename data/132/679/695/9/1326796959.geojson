@@ -26,6 +26,12 @@
     "lbl:bbox":"30.3399,47.71713,30.3799,47.75713",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8299134022156: \"c332609f-5b3c-49ff-913b-cad0e03b7275\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":699028
+        "gn:id":699028,
+        "ovtr:id":"c332609f-5b3c-49ff-913b-cad0e03b7275"
     },
     "wof:country":"UA",
     "wof:geomhash":"0423bb44026b7e12861218b3bd10fc9e",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326796959,
-    "wof:lastmodified":1566591220,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novo-Vozdvizhenka",
     "wof:parent_id":102088121,
     "wof:placetype":"locality",

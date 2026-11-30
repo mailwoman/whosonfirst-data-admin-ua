@@ -26,6 +26,12 @@
     "lbl:bbox":"26.36909,49.69844,26.40909,49.73844",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8077443465815: \"734ba702-99b8-40cd-ba5f-23b44fd1b6ad\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":688163
+        "gn:id":688163,
+        "ovtr:id":"734ba702-99b8-40cd-ba5f-23b44fd1b6ad"
     },
     "wof:country":"UA",
     "wof:geomhash":"cd3120a93a08b952896978aaf51517cc",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276317105,
-    "wof:lastmodified":1566592338,
+    "wof:lastmodified":1796066469,
     "wof:name":"Svinno",
     "wof:parent_id":102088453,
     "wof:placetype":"locality",

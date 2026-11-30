@@ -26,6 +26,12 @@
     "lbl:bbox":"31.19586,48.10028,31.23586,48.14028",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8884094381974: \"cbe6823f-f316-4b88-b091-1712fe86e11e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":699566
+        "gn:id":699566,
+        "ovtr:id":"cbe6823f-f316-4b88-b091-1712fe86e11e"
     },
     "wof:country":"UA",
     "wof:geomhash":"7199b8726f98ff1425b0cfa440da8911",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326612143,
-    "wof:lastmodified":1566591147,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novogrigor'yevka",
     "wof:parent_id":102088207,
     "wof:placetype":"locality",

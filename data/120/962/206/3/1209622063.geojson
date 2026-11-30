@@ -26,6 +26,12 @@
     "lbl:bbox":"25.56232,48.32105,25.60232,48.36105",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8746854280753: \"add9ac3a-2555-4593-9fe4-e523f1e084cc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":707203
+        "gn:id":707203,
+        "ovtr:id":"add9ac3a-2555-4593-9fe4-e523f1e084cc"
     },
     "wof:country":"UA",
     "wof:geomhash":"7e244fc413dc06c6bb8a68e1158a863c",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1209622063,
-    "wof:lastmodified":1566592377,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalineshti",
     "wof:parent_id":85633805,
     "wof:placetype":"locality",

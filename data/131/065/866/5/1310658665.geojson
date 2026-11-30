@@ -26,6 +26,12 @@
     "lbl:bbox":"27.61796,48.55601,27.65796,48.59601",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8520087742324: \"9d8e4777-a7a4-4d15-b58f-e6aa327da1d3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":688325
+        "gn:id":688325,
+        "ovtr:id":"9d8e4777-a7a4-4d15-b58f-e6aa327da1d3"
     },
     "wof:country":"UA",
     "wof:geomhash":"67e1c7a51a9ff34b181155cc4b32e2c0",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1310658665,
-    "wof:lastmodified":1566592934,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yastrebna",
     "wof:parent_id":1108815765,
     "wof:placetype":"locality",

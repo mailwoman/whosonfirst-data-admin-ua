@@ -26,6 +26,12 @@
     "lbl:bbox":"26.07935,49.58607,26.11935,49.62607",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8203543327208: \"e332422c-3c28-4b99-86d3-ec7f8be9742a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":705645
+        "gn:id":705645,
+        "ovtr:id":"e332422c-3c28-4b99-86d3-ec7f8be9742a"
     },
     "wof:country":"UA",
     "wof:geomhash":"3d4d1ce2da6cc438bceac9356b1325df",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259552165,
-    "wof:lastmodified":1566594259,
+    "wof:lastmodified":1796066469,
     "wof:name":"Klimkovtse",
     "wof:parent_id":102088379,
     "wof:placetype":"locality",

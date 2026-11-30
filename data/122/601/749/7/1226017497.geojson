@@ -26,6 +26,12 @@
     "lbl:bbox":"24.23833,49.93242,24.27833,49.97242",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8409950208469: \"5d87e795-0931-4205-8b52-2138320c9d1b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":695247
+        "gn:id":695247,
+        "ovtr:id":"5d87e795-0931-4205-8b52-2138320c9d1b"
     },
     "wof:country":"UA",
     "wof:geomhash":"cd5aa99af18bb4429a8a832772f9360e",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226017497,
-    "wof:lastmodified":1566594622,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rudan'tse",
     "wof:parent_id":102088459,
     "wof:placetype":"locality",

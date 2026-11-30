@@ -26,6 +26,12 @@
     "lbl:bbox":"25.99761,49.72989,26.03761,49.76989",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8252364618282: \"34f8f542-39e1-414a-bba6-258c7c18f315\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":697797
+        "gn:id":697797,
+        "ovtr:id":"34f8f542-39e1-414a-bba6-258c7c18f315"
     },
     "wof:country":"UA",
     "wof:geomhash":"e8833ebdf367c647901ddf78e0d720e4",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1260149307,
-    "wof:lastmodified":1566592713,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pecherna",
     "wof:parent_id":102088441,
     "wof:placetype":"locality",

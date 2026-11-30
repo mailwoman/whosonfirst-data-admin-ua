@@ -26,6 +26,12 @@
     "lbl:bbox":"24.49728,50.01488,24.53728,50.05488",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8872002504331: \"a9a89ea2-af0d-432e-89b1-9258f06d7bb0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":689244
+        "gn:id":689244,
+        "ovtr:id":"a9a89ea2-af0d-432e-89b1-9258f06d7bb0"
     },
     "wof:country":"UA",
     "wof:geomhash":"6e3fd73d20c87b7f3b979f7735a500fc",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259553175,
-    "wof:lastmodified":1566594263,
+    "wof:lastmodified":1796066469,
     "wof:name":"Volitsa Derevlyan'ska",
     "wof:parent_id":102088435,
     "wof:placetype":"locality",

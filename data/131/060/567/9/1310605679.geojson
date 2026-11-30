@@ -26,6 +26,12 @@
     "lbl:bbox":"38.32206,47.80644,38.36206,47.84644",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8596818003087: \"5c04de10-791e-4622-9697-c8b5b857a9c4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":688188
+        "gn:id":688188,
+        "ovtr:id":"5c04de10-791e-4622-9697-c8b5b857a9c4"
     },
     "wof:country":"UA",
     "wof:geomhash":"b24d1e2b270fdcafcf9383c7f8c2a340",
@@ -72,7 +79,7 @@
         }
     ],
     "wof:id":1310605679,
-    "wof:lastmodified":1566593091,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yelyzaveto-Mykolayivka",
     "wof:parent_id":102088577,
     "wof:placetype":"locality",

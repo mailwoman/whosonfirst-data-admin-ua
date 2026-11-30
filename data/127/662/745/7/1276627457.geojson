@@ -26,6 +26,12 @@
     "lbl:bbox":"23.2012,49.70438,23.2412,49.74438",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8475470571454: \"c97c50a9-0319-4eb2-ada5-a1eee81ae21c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":710440
+        "gn:id":710440,
+        "ovtr:id":"c97c50a9-0319-4eb2-ada5-a1eee81ae21c"
     },
     "wof:country":"UA",
     "wof:geomhash":"6deff2c6d6b21a752c9411caa7e97962",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1276627457,
-    "wof:lastmodified":1566592313,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chizhovitse",
     "wof:parent_id":102088333,
     "wof:placetype":"locality",

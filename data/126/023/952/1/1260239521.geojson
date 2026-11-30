@@ -26,6 +26,12 @@
     "lbl:bbox":"28.59464,49.05631,28.63464,49.09631",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8785879038533: \"249d3ffb-b528-4ef3-aa90-5b2bef4e0fa4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":701795
+        "gn:id":701795,
+        "ovtr:id":"249d3ffb-b528-4ef3-aa90-5b2bef4e0fa4"
     },
     "wof:country":"UA",
     "wof:geomhash":"f178780bf9bae843f9a90249ec147a2c",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1260239521,
-    "wof:lastmodified":1566592701,
+    "wof:lastmodified":1796066469,
     "wof:name":"Markovka",
     "wof:parent_id":102088331,
     "wof:placetype":"locality",

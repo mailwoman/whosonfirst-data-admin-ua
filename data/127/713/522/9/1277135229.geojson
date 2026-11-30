@@ -26,6 +26,12 @@
     "lbl:bbox":"25.33737,49.7221,25.37737,49.7621",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8630223183876: \"181f1769-0c12-4f5b-8867-0749b3d1aff7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":700262
+        "gn:id":700262,
+        "ovtr:id":"181f1769-0c12-4f5b-8867-0749b3d1aff7"
     },
     "wof:country":"UA",
     "wof:geomhash":"167a7d7b8f9f139150c6c52c0237da18",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1277135229,
-    "wof:lastmodified":1566592205,
+    "wof:lastmodified":1796066469,
     "wof:name":"Neterpin'tse",
     "wof:parent_id":102088409,
     "wof:placetype":"locality",

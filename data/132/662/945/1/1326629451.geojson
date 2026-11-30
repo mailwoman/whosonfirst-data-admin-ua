@@ -26,6 +26,12 @@
     "lbl:bbox":"36.5676,47.92568,36.6076,47.96568",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8617330798847: \"ec296232-a144-4996-a518-ca1e9d6364bf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":688460
+        "gn:id":688460,
+        "ovtr:id":"ec296232-a144-4996-a518-ca1e9d6364bf"
     },
     "wof:country":"UA",
     "wof:geomhash":"dd945735a6d50360beb9cc4d10c221f1",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1326629451,
-    "wof:lastmodified":1566591257,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yanvars'ke",
     "wof:parent_id":102088497,
     "wof:placetype":"locality",

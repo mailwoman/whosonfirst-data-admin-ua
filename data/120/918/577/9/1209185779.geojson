@@ -26,6 +26,12 @@
     "lbl:bbox":"30.70649,47.75467,30.74649,47.79467",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8007153175147: \"3938ba56-fc3d-42ed-b502-f125ef697bba\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":702143
+        "gn:id":702143,
+        "ovtr:id":"3938ba56-fc3d-42ed-b502-f125ef697bba"
     },
     "wof:country":"UA",
     "wof:geomhash":"af9f54356baa08d814216a5ac88e33e7",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209185779,
-    "wof:lastmodified":1566592547,
+    "wof:lastmodified":1796066469,
     "wof:name":"Malaya Vradiyevka",
     "wof:parent_id":85633805,
     "wof:placetype":"locality",

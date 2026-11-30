@@ -26,6 +26,12 @@
     "lbl:bbox":"29.75261,48.69403,29.79261,48.73403",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8735129169125: \"f06cdcfb-3032-4f34-97ff-1f0d5dc5c29e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":695438
+        "gn:id":695438,
+        "ovtr:id":"f06cdcfb-3032-4f34-97ff-1f0d5dc5c29e"
     },
     "wof:country":"UA",
     "wof:geomhash":"0364fc3a8cff0ec2e13f7c9d99eb3ebf",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327491471,
-    "wof:lastmodified":1566591172,
+    "wof:lastmodified":1796066469,
     "wof:name":"Roskoshovka",
     "wof:parent_id":102088297,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"31.92898,47.58242,31.96898,47.62242",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8774690630777: \"b085a818-8a5c-4c76-85f0-e4bc9a391bb6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":689320
+        "gn:id":689320,
+        "ovtr:id":"b085a818-8a5c-4c76-85f0-e4bc9a391bb6"
     },
     "wof:country":"UA",
     "wof:geomhash":"cae55a937a2125ba2d61400d6bc3f279",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343643583,
-    "wof:lastmodified":1566591531,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vodyanoye",
     "wof:parent_id":102088157,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"30.10168,49.99011,30.14168,50.03011",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8913938206403: \"a459c5f7-6a1c-4ec1-ba72-ebcc3a204f3b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":689561
+        "gn:id":689561,
+        "ovtr:id":"a459c5f7-6a1c-4ec1-ba72-ebcc3a204f3b"
     },
     "wof:country":"UA",
     "wof:geomhash":"85a8c385bbce5fb7f47c5f8c5808b88a",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343547219,
-    "wof:lastmodified":1566591505,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vinnitskiye Stavy",
     "wof:parent_id":102088687,
     "wof:placetype":"locality",

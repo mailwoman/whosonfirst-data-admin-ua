@@ -26,6 +26,12 @@
     "lbl:bbox":"31.73587,47.9705,31.77587,48.0105",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8574301276587: \"7639eedd-5067-4e8e-9bc6-272677a282c6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":713026
+        "gn:id":713026,
+        "ovtr:id":"7639eedd-5067-4e8e-9bc6-272677a282c6"
     },
     "wof:country":"UA",
     "wof:geomhash":"64950c8011565a0b48be91cc90fec6c7",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1327023533,
-    "wof:lastmodified":1566591188,
+    "wof:lastmodified":1796066469,
     "wof:name":"Babinka",
     "wof:parent_id":102088259,
     "wof:placetype":"locality",

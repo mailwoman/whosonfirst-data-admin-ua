@@ -26,6 +26,12 @@
     "lbl:bbox":"29.66029,48.45405,29.70029,48.49405",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8847920418003: \"75548664-ae74-4928-9b5b-1d34162d792d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":693877
+        "gn:id":693877,
+        "ovtr:id":"75548664-ae74-4928-9b5b-1d34162d792d"
     },
     "wof:country":"UA",
     "wof:geomhash":"ffd3cc144b288287c10ad4f93edd7aa8",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243026223,
-    "wof:lastmodified":1566594144,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shumilovo",
     "wof:parent_id":102088253,
     "wof:placetype":"locality",

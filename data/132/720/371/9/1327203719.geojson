@@ -26,6 +26,12 @@
     "lbl:bbox":"24.24554,49.98817,24.28554,50.02817",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8610137832728: \"d2cda68c-b1d0-4928-ba58-2080610bab3b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":705430
+        "gn:id":705430,
+        "ovtr:id":"d2cda68c-b1d0-4928-ba58-2080610bab3b"
     },
     "wof:country":"UA",
     "wof:geomhash":"89310f663c045b17e74c1128568d19c6",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1327203719,
-    "wof:lastmodified":1566591305,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kolodentse",
     "wof:parent_id":102088459,
     "wof:placetype":"locality",

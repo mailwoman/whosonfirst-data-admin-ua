@@ -26,6 +26,12 @@
     "lbl:bbox":"32.04543,47.74931,32.08543,47.78931",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8017775020223: \"fe8c0d8e-6cff-4710-a8d7-2866c5a4edfc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":709234
+        "gn:id":709234,
+        "ovtr:id":"fe8c0d8e-6cff-4710-a8d7-2866c5a4edfc"
     },
     "wof:country":"UA",
     "wof:geomhash":"8dd2ffabc0e713abebb7d448807c0e76",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310683153,
-    "wof:lastmodified":1566593068,
+    "wof:lastmodified":1796066469,
     "wof:name":"Fedoro-Mikhaylovka",
     "wof:parent_id":102088157,
     "wof:placetype":"locality",

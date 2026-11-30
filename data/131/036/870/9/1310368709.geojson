@@ -26,6 +26,12 @@
     "lbl:bbox":"29.90041,47.14396,29.94041,47.18396",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8981765781866: \"a88e8d6f-4347-4c6e-9fe2-d6ad80c46add\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":709417
+        "gn:id":709417,
+        "ovtr:id":"a88e8d6f-4347-4c6e-9fe2-d6ad80c46add"
     },
     "wof:country":"UA",
     "wof:geomhash":"a34b304ae384fb2a8a9414b0bd2426ee",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310368709,
-    "wof:lastmodified":1566592960,
+    "wof:lastmodified":1796066469,
     "wof:name":"Durbayly",
     "wof:parent_id":102088003,
     "wof:placetype":"locality",

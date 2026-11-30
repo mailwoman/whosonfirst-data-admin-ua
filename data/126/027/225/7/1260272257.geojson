@@ -26,6 +26,12 @@
     "lbl:bbox":"26.53653,49.43028,26.57653,49.47028",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8983166985060: \"169723b9-0860-4dd4-8549-5c529bce1f16\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":711861
+        "gn:id":711861,
+        "ovtr:id":"169723b9-0860-4dd4-8549-5c529bce1f16"
     },
     "wof:country":"UA",
     "wof:geomhash":"4e460f493f38c4b9c3e898f94cf7fc76",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260272257,
-    "wof:lastmodified":1566592753,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bokiyevka",
     "wof:parent_id":102088397,
     "wof:placetype":"locality",

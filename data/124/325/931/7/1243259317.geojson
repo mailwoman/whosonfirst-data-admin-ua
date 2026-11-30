@@ -26,6 +26,12 @@
     "lbl:bbox":"32.56333,46.69667,32.60333,46.73667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8264196888869: \"d9eee68d-2798-4e53-bcd8-e6d4016e2ec6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":689459
+        "gn:id":689459,
+        "ovtr:id":"d9eee68d-2798-4e53-bcd8-e6d4016e2ec6"
     },
     "wof:country":"UA",
     "wof:geomhash":"e811f0b697be5cc4ef81bfd12064ef76",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243259317,
-    "wof:lastmodified":1566594100,
+    "wof:lastmodified":1796066469,
     "wof:name":"Visuntsy",
     "wof:parent_id":1108730653,
     "wof:placetype":"locality",

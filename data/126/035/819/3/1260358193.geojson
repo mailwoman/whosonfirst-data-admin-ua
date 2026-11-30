@@ -26,6 +26,12 @@
     "lbl:bbox":"24.94335,49.39121,24.98335,49.43121",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8615904473606: \"0757a027-b2d1-4c3e-b00c-18f598d8827b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":696438
+        "gn:id":696438,
+        "ovtr:id":"0757a027-b2d1-4c3e-b00c-18f598d8827b"
     },
     "wof:country":"UA",
     "wof:geomhash":"def5c61e6acdcb7349af652983e0f880",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260358193,
-    "wof:lastmodified":1566592787,
+    "wof:lastmodified":1796066469,
     "wof:name":"Posukhuv",
     "wof:parent_id":102088307,
     "wof:placetype":"locality",

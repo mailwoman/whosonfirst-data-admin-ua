@@ -26,6 +26,12 @@
     "lbl:bbox":"25.20158,49.65158,25.24158,49.69158",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8390441228646: \"8a93ca43-4bdf-4cbe-bcdb-250a224a42d1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":689115
+        "gn:id":689115,
+        "ovtr:id":"8a93ca43-4bdf-4cbe-bcdb-250a224a42d1"
     },
     "wof:country":"UA",
     "wof:geomhash":"7657fb65d0d09013ba83deeea9305ada",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1225912983,
-    "wof:lastmodified":1566594537,
+    "wof:lastmodified":1796066469,
     "wof:name":"Volosuvka",
     "wof:parent_id":102088409,
     "wof:placetype":"locality",

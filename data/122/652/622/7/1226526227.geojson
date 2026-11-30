@@ -26,6 +26,12 @@
     "lbl:bbox":"26.52528,49.46989,26.56528,49.50989",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8686190373548: \"31230fe4-5cd7-4690-8ad8-8b3f2e17d339\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":691325
+        "gn:id":691325,
+        "ovtr:id":"31230fe4-5cd7-4690-8ad8-8b3f2e17d339"
     },
     "wof:country":"UA",
     "wof:geomhash":"aabb9d41c9014a2d20e29455b534579a",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226526227,
-    "wof:lastmodified":1566594600,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tretel'niki",
     "wof:parent_id":102088397,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"28.39643,49.61766,28.43643,49.65766",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8141944871097: \"f62c1f81-f83a-46e1-a493-427f2220f824\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":702046
+        "gn:id":702046,
+        "ovtr:id":"f62c1f81-f83a-46e1-a493-427f2220f824"
     },
     "wof:country":"UA",
     "wof:geomhash":"6b04f912c08ed2fa61022642c989540c",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310557441,
-    "wof:lastmodified":1566592969,
+    "wof:lastmodified":1796066469,
     "wof:name":"Maloye Kutyshche",
     "wof:parent_id":102088463,
     "wof:placetype":"locality",

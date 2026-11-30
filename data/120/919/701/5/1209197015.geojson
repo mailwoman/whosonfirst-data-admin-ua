@@ -26,6 +26,12 @@
     "lbl:bbox":"23.74728,50.07006,23.78728,50.11006",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8833604023770: \"369558a6-f67b-4a51-9642-71fc5c474f47\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":706427
+        "gn:id":706427,
+        "ovtr:id":"369558a6-f67b-4a51-9642-71fc5c474f47"
     },
     "wof:country":"UA",
     "wof:geomhash":"4d390e9730e3d1309e1997f6cbb06e90",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209197015,
-    "wof:lastmodified":1566592564,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khitreyki",
     "wof:parent_id":85633805,
     "wof:placetype":"locality",

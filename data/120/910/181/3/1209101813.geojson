@@ -26,6 +26,12 @@
     "lbl:bbox":"26.8891,48.93899,26.9291,48.97899",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8114397436624: \"d3bc0d53-eda0-4900-9835-414010da1ed9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":696678
+        "gn:id":696678,
+        "ovtr:id":"d3bc0d53-eda0-4900-9835-414010da1ed9"
     },
     "wof:country":"UA",
     "wof:geomhash":"02d37ae9c886026900f411366cb0e2ad",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1209101813,
-    "wof:lastmodified":1566592588,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pol'nyy Mukarov",
     "wof:parent_id":85633805,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"24.82977,49.54041,24.86977,49.58041",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8306050153646: \"049ecbe4-f117-41d6-b1dd-5cf6a7886204\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":692378
+        "gn:id":692378,
+        "ovtr:id":"049ecbe4-f117-41d6-b1dd-5cf6a7886204"
     },
     "wof:country":"UA",
     "wof:geomhash":"4bbcae90ecfd6c349a463fcd54dc6447",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259938403,
-    "wof:lastmodified":1566594329,
+    "wof:lastmodified":1796066469,
     "wof:name":"Strygan'tse",
     "wof:parent_id":102088307,
     "wof:placetype":"locality",

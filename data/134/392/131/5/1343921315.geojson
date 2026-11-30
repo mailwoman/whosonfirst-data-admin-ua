@@ -26,6 +26,12 @@
     "lbl:bbox":"31.01333,47.16333,31.05333,47.20333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8642721428031: \"4cc75af5-4bd8-480e-bd5b-78989bed9dd4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":699529
+        "gn:id":699529,
+        "ovtr:id":"4cc75af5-4bd8-480e-bd5b-78989bed9dd4"
     },
     "wof:country":"UA",
     "wof:geomhash":"91aa979ec9b93fea86178e3117d09375",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1343921315,
-    "wof:lastmodified":1566591639,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novo-Kal'chevo",
     "wof:parent_id":85688877,
     "wof:placetype":"locality",

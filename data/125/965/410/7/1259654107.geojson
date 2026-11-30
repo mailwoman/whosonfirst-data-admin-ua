@@ -26,6 +26,12 @@
     "lbl:bbox":"38.59106,49.41963,38.63106,49.45963",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8185451899456: \"bdbfc406-47d7-4808-9871-8b0e34d658c4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":708054
+        "gn:id":708054,
+        "ovtr:id":"bdbfc406-47d7-4808-9871-8b0e34d658c4"
     },
     "wof:country":"UA",
     "wof:geomhash":"74c78a22aef58bb7c725860b6487a3ad",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1259654107,
-    "wof:lastmodified":1566594239,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hrytsayivka",
     "wof:parent_id":102088961,
     "wof:placetype":"locality",

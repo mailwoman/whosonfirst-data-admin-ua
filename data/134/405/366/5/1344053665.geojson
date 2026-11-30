@@ -26,6 +26,12 @@
     "lbl:bbox":"37.83743,49.31757,37.87743,49.35757",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8790045861754: \"a7798a4c-e125-4246-86b5-727dbcb5c1d7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9114587
+        "gn:id":9114587,
+        "ovtr:id":"a7798a4c-e125-4246-86b5-727dbcb5c1d7"
     },
     "wof:country":"UA",
     "wof:geomhash":"0b5c8752907a69fcdd883dbe79dca7d7",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1344053665,
-    "wof:lastmodified":1566591701,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novoserhiyivka",
     "wof:parent_id":102088861,
     "wof:placetype":"locality",

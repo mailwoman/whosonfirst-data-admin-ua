@@ -26,6 +26,12 @@
     "lbl:bbox":"24.47827,48.27439,24.51827,48.31439",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8206956651414: \"6475b340-4582-41ed-af82-3fc698491970\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8333744
+        "gn:id":8333744,
+        "ovtr:id":"6475b340-4582-41ed-af82-3fc698491970"
     },
     "wof:country":"UA",
     "wof:geomhash":"8b741b76b7ad795a665fcb96d9b7685a",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1259374775,
-    "wof:lastmodified":1566594246,
+    "wof:lastmodified":1796066469,
     "wof:name":"Voronenko",
     "wof:parent_id":1108730825,
     "wof:placetype":"locality",

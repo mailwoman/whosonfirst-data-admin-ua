@@ -26,6 +26,12 @@
     "lbl:bbox":"29.49621,49.04712,29.53621,49.08712",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8484332903396: \"d2e775a1-3300-44b8-9250-e17c7b4f11fa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":688319
+        "gn:id":688319,
+        "ovtr:id":"d2e775a1-3300-44b8-9250-e17c7b4f11fa"
     },
     "wof:country":"UA",
     "wof:geomhash":"b2ec71d9517308d0c9b67d7bc203a021",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259551879,
-    "wof:lastmodified":1566594259,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yastrubintsy",
     "wof:parent_id":102088381,
     "wof:placetype":"locality",

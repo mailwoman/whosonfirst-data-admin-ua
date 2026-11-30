@@ -26,6 +26,12 @@
     "lbl:bbox":"38.32758,49.05896,38.36758,49.09896",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8566836314674: \"0c3e5cfa-ed42-43fa-84ff-177df4902e34\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":696091
+        "gn:id":696091,
+        "ovtr:id":"0c3e5cfa-ed42-43fa-84ff-177df4902e34"
     },
     "wof:country":"UA",
     "wof:geomhash":"a1b596100d7bd54828893378b3ee5f93",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1209886505,
-    "wof:lastmodified":1566592590,
+    "wof:lastmodified":1796066469,
     "wof:name":"Psyenychne",
     "wof:parent_id":102088857,
     "wof:placetype":"locality",

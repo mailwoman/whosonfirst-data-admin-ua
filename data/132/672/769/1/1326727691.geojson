@@ -26,6 +26,12 @@
     "lbl:bbox":"24.76333,49.21333,24.80333,49.25333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8884266285075: \"657ca268-df73-4909-b335-54b7d211d626\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":708850
+        "gn:id":708850,
+        "ovtr:id":"657ca268-df73-4909-b335-54b7d211d626"
     },
     "wof:country":"UA",
     "wof:geomhash":"bf9e4fbceda82d2cb0816d39bfec4f4d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326727691,
-    "wof:lastmodified":1566591091,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gerbutuv",
     "wof:parent_id":102088223,
     "wof:placetype":"locality",

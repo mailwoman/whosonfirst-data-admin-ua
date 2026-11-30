@@ -26,6 +26,12 @@
     "lbl:bbox":"26.94873,49.10317,26.98873,49.14317",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8145569278159: \"98f18d5b-9693-448b-ac9a-cc292cfe6292\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":693536
+        "gn:id":693536,
+        "ovtr:id":"98f18d5b-9693-448b-ac9a-cc292cfe6292"
     },
     "wof:country":"UA",
     "wof:geomhash":"24281e56ccab2b58e8cc49961b5bd4fd",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259968873,
-    "wof:lastmodified":1566594242,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sloboda Glushkovetskaya",
     "wof:parent_id":102088317,
     "wof:placetype":"locality",

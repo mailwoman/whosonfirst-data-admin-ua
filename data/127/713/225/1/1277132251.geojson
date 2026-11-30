@@ -26,6 +26,12 @@
     "lbl:bbox":"23.67245,51.34031,23.71245,51.38031",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8645063173518: \"74fc6486-4635-4502-a8d9-3825c8d40f60\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":687936
+        "gn:id":687936,
+        "ovtr:id":"74fc6486-4635-4502-a8d9-3825c8d40f60"
     },
     "wof:country":"UA",
     "wof:geomhash":"e3fb21d497ddc7a1e295cef5c1619f79",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1277132251,
-    "wof:lastmodified":1566592203,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zabuzh'ye",
     "wof:parent_id":102088727,
     "wof:placetype":"locality",

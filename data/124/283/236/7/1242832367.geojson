@@ -26,6 +26,12 @@
     "lbl:bbox":"29.42817,48.7468,29.46817,48.7868",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8986294535822: \"227baaf8-f458-4494-b2f5-8c55fc190055\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":707738
+        "gn:id":707738,
+        "ovtr:id":"227baaf8-f458-4494-b2f5-8c55fc190055"
     },
     "wof:country":"UA",
     "wof:geomhash":"c813a379714266a7cb9ef115eb0fe74b",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1242832367,
-    "wof:lastmodified":1566594153,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ignatovka",
     "wof:parent_id":102088325,
     "wof:placetype":"locality",

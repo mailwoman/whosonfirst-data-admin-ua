@@ -26,6 +26,12 @@
     "lbl:bbox":"25.28447,49.63992,25.32447,49.67992",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8893563772306: \"71150ff0-cfcc-4d96-beb9-d5889d1d73b6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":710285
+        "gn:id":710285,
+        "ovtr:id":"71150ff0-cfcc-4d96-beb9-d5889d1d73b6"
     },
     "wof:country":"UA",
     "wof:geomhash":"224e0837cd2a101fd921432388567206",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209373123,
-    "wof:lastmodified":1566592398,
+    "wof:lastmodified":1796066469,
     "wof:name":"Danilovtse",
     "wof:parent_id":85633805,
     "wof:placetype":"locality",

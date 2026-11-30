@@ -26,6 +26,12 @@
     "lbl:bbox":"26.51694,49.73073,26.55694,49.77073",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8491888446028: \"a3216d62-749f-4ff9-83e0-1f56e7452c34\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":711584
+        "gn:id":711584,
+        "ovtr:id":"a3216d62-749f-4ff9-83e0-1f56e7452c34"
     },
     "wof:country":"UA",
     "wof:geomhash":"a616f968a802d3fe0c9423ed65c1c9ac",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209298355,
-    "wof:lastmodified":1566592531,
+    "wof:lastmodified":1796066469,
     "wof:name":"Borshchevka",
     "wof:parent_id":85633805,
     "wof:placetype":"locality",

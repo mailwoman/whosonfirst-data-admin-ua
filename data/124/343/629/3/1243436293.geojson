@@ -26,6 +26,12 @@
     "lbl:bbox":"32.74885,47.66154,32.78885,47.70154",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8739386799516: \"d23e5fec-a7ee-46ea-b2ae-db8369c77092\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":699642
+        "gn:id":699642,
+        "ovtr:id":"d23e5fec-a7ee-46ea-b2ae-db8369c77092"
     },
     "wof:country":"UA",
     "wof:geomhash":"01956259b795090ff8f4c7c4e08aa643",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243436293,
-    "wof:lastmodified":1566594217,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novo-Chudnovo",
     "wof:parent_id":102088265,
     "wof:placetype":"locality",

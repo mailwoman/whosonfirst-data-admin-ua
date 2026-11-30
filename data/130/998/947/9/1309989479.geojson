@@ -26,6 +26,12 @@
     "lbl:bbox":"38.80816,49.43719,38.84816,49.47719",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8605144303894: \"11fd42d0-b326-4945-b4a1-d150fb3e8408\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":691137
+        "gn:id":691137,
+        "ovtr:id":"11fd42d0-b326-4945-b4a1-d150fb3e8408"
     },
     "wof:country":"UA",
     "wof:geomhash":"c1c58ec604382e1063246d9d420f79d6",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1309989479,
-    "wof:lastmodified":1566593782,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tsiluykove",
     "wof:parent_id":102088961,
     "wof:placetype":"locality",

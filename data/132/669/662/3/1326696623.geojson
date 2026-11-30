@@ -26,6 +26,12 @@
     "lbl:bbox":"29.75594,47.25489,29.79594,47.29489",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8662190547944: \"ab777f00-600c-4828-ab59-e0affe774c40\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":701495
+        "gn:id":701495,
+        "ovtr:id":"ab777f00-600c-4828-ab59-e0affe774c40"
     },
     "wof:country":"UA",
     "wof:geomhash":"83c85aea9faafebc3541581c8022beab",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1326696623,
-    "wof:lastmodified":1566591124,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mayors'ke",
     "wof:parent_id":102088023,
     "wof:placetype":"locality",

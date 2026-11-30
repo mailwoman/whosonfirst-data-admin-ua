@@ -26,6 +26,12 @@
     "lbl:bbox":"24.68665,50.16181,24.72665,50.20181",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8132515246372: \"43292f29-fc90-4f0c-bd95-e54717620b48\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":701914
+        "gn:id":701914,
+        "ovtr:id":"43292f29-fc90-4f0c-bd95-e54717620b48"
     },
     "wof:country":"UA",
     "wof:geomhash":"d75b203bbd59b548ee771ed0ad833de0",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243233463,
-    "wof:lastmodified":1566594078,
+    "wof:lastmodified":1796066469,
     "wof:name":"Manastyrek Okhladovski",
     "wof:parent_id":102088501,
     "wof:placetype":"locality",

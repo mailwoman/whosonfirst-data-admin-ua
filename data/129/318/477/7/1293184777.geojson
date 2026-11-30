@@ -26,6 +26,12 @@
     "lbl:bbox":"26.65399,49.71001,26.69399,49.75001",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8939742818520: \"ab2da540-7277-4b63-b237-da58c48de2d9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":702216
+        "gn:id":702216,
+        "ovtr:id":"ab2da540-7277-4b63-b237-da58c48de2d9"
     },
     "wof:country":"UA",
     "wof:geomhash":"d6434ba5fc53d36ab3953bba7007f7e1",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293184777,
-    "wof:lastmodified":1566592003,
+    "wof:lastmodified":1796066469,
     "wof:name":"Malaya Klitna",
     "wof:parent_id":102088455,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"31.11322,49.43603,31.15322,49.47603",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8692476113712: \"c1f0d5e8-101d-4455-9260-f6a4c54d4917\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":688759
+        "gn:id":688759,
+        "ovtr:id":"c1f0d5e8-101d-4455-9260-f6a4c54d4917"
     },
     "wof:country":"UA",
     "wof:geomhash":"8b83c40153182296963f7554b91d93fb",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1309812679,
-    "wof:lastmodified":1566593873,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vygrayev",
     "wof:parent_id":102088565,
     "wof:placetype":"locality",

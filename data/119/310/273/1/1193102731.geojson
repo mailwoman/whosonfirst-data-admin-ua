@@ -26,6 +26,12 @@
     "lbl:bbox":"33.96566,49.07421,34.00566,49.11421",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8212766164083: \"044d0b97-e69a-4825-b0ab-0fc3434e94bc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11141034
+        "gn:id":11141034,
+        "ovtr:id":"044d0b97-e69a-4825-b0ab-0fc3434e94bc"
     },
     "wof:country":"UA",
     "wof:geomhash":"f78dbbef7699b01cf88333fc9aa19d7f",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1193102731,
-    "wof:lastmodified":1566592684,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sukhyy Korelyachok",
     "wof:parent_id":102088651,
     "wof:placetype":"locality",

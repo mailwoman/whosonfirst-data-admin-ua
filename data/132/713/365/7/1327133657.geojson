@@ -26,6 +26,12 @@
     "lbl:bbox":"34.15928,48.66778,34.19928,48.70778",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8299258111093: \"d886b410-d2d7-4d37-a92e-369b62514636\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":711638
+        "gn:id":711638,
+        "ovtr:id":"d886b410-d2d7-4d37-a92e-369b62514636"
     },
     "wof:country":"UA",
     "wof:geomhash":"c8aa41b37ab7cec8cb1752ddab73812a",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1327133657,
-    "wof:lastmodified":1566591161,
+    "wof:lastmodified":1796066469,
     "wof:name":"Borodayivs'ki Khutory",
     "wof:parent_id":102088525,
     "wof:placetype":"locality",

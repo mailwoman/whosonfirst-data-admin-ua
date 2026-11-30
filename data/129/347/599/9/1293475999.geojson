@@ -26,6 +26,12 @@
     "lbl:bbox":"31.31356,49.89357,31.35356,49.93357",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8847904605775: \"e425d31d-8b75-4bae-b2f8-c5332e6d4767\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":702013
+        "gn:id":702013,
+        "ovtr:id":"e425d31d-8b75-4bae-b2f8-c5332e6d4767"
     },
     "wof:country":"UA",
     "wof:geomhash":"9d1dad051048adc6f23b6d4f5826dee0",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293475999,
-    "wof:lastmodified":1566591907,
+    "wof:lastmodified":1796066469,
     "wof:name":"Malyy Bukrin",
     "wof:parent_id":102088649,
     "wof:placetype":"locality",

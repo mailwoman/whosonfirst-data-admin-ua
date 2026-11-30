@@ -26,6 +26,12 @@
     "lbl:bbox":"26.14348,49.45199,26.18348,49.49199",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8011552356178: \"94c2ad66-5b10-4f3a-8db0-deddf4e0d034\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":710404
+        "gn:id":710404,
+        "ovtr:id":"94c2ad66-5b10-4f3a-8db0-deddf4e0d034"
     },
     "wof:country":"UA",
     "wof:geomhash":"6d8b6aea595b3b83eee6882017b9f301",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1260237661,
-    "wof:lastmodified":1566592703,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chornilovka",
     "wof:parent_id":102088379,
     "wof:placetype":"locality",

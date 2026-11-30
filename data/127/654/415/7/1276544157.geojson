@@ -26,6 +26,12 @@
     "lbl:bbox":"24.43102,49.31414,24.47102,49.35414",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8184799322238: \"098e9be8-1cb4-42af-a299-c2d27143e47a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":696886
+        "gn:id":696886,
+        "ovtr:id":"098e9be8-1cb4-42af-a299-c2d27143e47a"
     },
     "wof:country":"UA",
     "wof:geomhash":"2a13c8890ace773f2bf27dd276bb754d",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1276544157,
-    "wof:lastmodified":1566592330,
+    "wof:lastmodified":1796066469,
     "wof:name":"Podmikhaylovtsy",
     "wof:parent_id":102088281,
     "wof:placetype":"locality",

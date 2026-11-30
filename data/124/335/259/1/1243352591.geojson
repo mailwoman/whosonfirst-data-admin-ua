@@ -26,6 +26,12 @@
     "lbl:bbox":"27.14509,49.49199,27.18509,49.53199",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8345410454624: \"5284f9e9-d739-49cd-a4f7-4d8eb4f3c4d1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":713214
+        "gn:id":713214,
+        "ovtr:id":"5284f9e9-d739-49cd-a4f7-4d8eb4f3c4d1"
     },
     "wof:country":"UA",
     "wof:geomhash":"14bfd4d57c7db46114c6e966dedc7cb6",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243352591,
-    "wof:lastmodified":1566594120,
+    "wof:lastmodified":1796066469,
     "wof:name":"Arkadiyevtsy",
     "wof:parent_id":1108815719,
     "wof:placetype":"locality",

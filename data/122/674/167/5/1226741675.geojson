@@ -26,6 +26,12 @@
     "lbl:bbox":"25.47916,48.77299,25.51916,48.81299",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8259563121264: \"17a94d51-5aa3-419d-b291-5365dee06b9e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":705280
+        "gn:id":705280,
+        "ovtr:id":"17a94d51-5aa3-419d-b291-5365dee06b9e"
     },
     "wof:country":"UA",
     "wof:geomhash":"a6e323adedd5068599785b5fcf063739",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226741675,
-    "wof:lastmodified":1566594439,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kolyanki",
     "wof:parent_id":102088137,
     "wof:placetype":"locality",

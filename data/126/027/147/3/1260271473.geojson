@@ -26,6 +26,12 @@
     "lbl:bbox":"31.9927,47.94489,32.0327,47.98489",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8743022189852: \"5df684d6-14ed-4606-9295-3da60fa791df\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":689334
+        "gn:id":689334,
+        "ovtr:id":"5df684d6-14ed-4606-9295-3da60fa791df"
     },
     "wof:country":"UA",
     "wof:geomhash":"91fbef75e11c1f6b55f12da8d0a9dc81",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260271473,
-    "wof:lastmodified":1566592754,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vodyana-Mikhaylovka",
     "wof:parent_id":102088259,
     "wof:placetype":"locality",

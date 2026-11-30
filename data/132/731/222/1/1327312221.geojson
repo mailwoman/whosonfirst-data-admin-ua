@@ -26,6 +26,12 @@
     "lbl:bbox":"30.57967,48.52707,30.61967,48.56707",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8725614736793: \"e11b19be-a130-47b3-a7e4-c73ad5e86d8e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11524314
+        "gn:id":11524314,
+        "ovtr:id":"e11b19be-a130-47b3-a7e4-c73ad5e86d8e"
     },
     "wof:country":"UA",
     "wof:geomhash":"0bcb5a177854385bdef56c4fd304244b",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1327312221,
-    "wof:lastmodified":1566591082,
+    "wof:lastmodified":1796066469,
     "wof:name":"Koponkovate",
     "wof:parent_id":102088353,
     "wof:placetype":"locality",

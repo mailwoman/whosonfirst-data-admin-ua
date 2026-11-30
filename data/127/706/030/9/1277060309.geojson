@@ -26,6 +26,12 @@
     "lbl:bbox":"26.9249,48.95089,26.9649,48.99089",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8384766602307: \"4f160887-3f0e-42df-9589-c6e8e2df77ec\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":696908
+        "gn:id":696908,
+        "ovtr:id":"4f160887-3f0e-42df-9589-c6e8e2df77ec"
     },
     "wof:country":"UA",
     "wof:geomhash":"3453a7e5701ed211387ea83d387991ae",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1277060309,
-    "wof:lastmodified":1566592075,
+    "wof:lastmodified":1796066469,
     "wof:name":"Podlesnyy Mukarov",
     "wof:parent_id":102088237,
     "wof:placetype":"locality",

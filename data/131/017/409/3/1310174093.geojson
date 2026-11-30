@@ -26,6 +26,12 @@
     "lbl:bbox":"25.15982,49.50701,25.19982,49.54701",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8614088190042: \"5964bce2-777e-452e-8b7a-58818ebcdaef\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":688747
+        "gn:id":688747,
+        "ovtr:id":"5964bce2-777e-452e-8b7a-58818ebcdaef"
     },
     "wof:country":"UA",
     "wof:geomhash":"aeb96632bc26bd0a8b06ffbc6ee45a04",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310174093,
-    "wof:lastmodified":1566593021,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vymysluvka",
     "wof:parent_id":102088321,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"26.59836,48.41992,26.63836,48.45992",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8404312851215: \"d648feea-04c9-41f0-be37-62e34cbfeadb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":698339
+        "gn:id":698339,
+        "ovtr:id":"d648feea-04c9-41f0-be37-62e34cbfeadb"
     },
     "wof:country":"UA",
     "wof:geomhash":"7b16f78da5b555629669fb8a216527b6",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1276118483,
-    "wof:lastmodified":1566592152,
+    "wof:lastmodified":1796066469,
     "wof:name":"Osel'yevka",
     "wof:parent_id":102088129,
     "wof:placetype":"locality",

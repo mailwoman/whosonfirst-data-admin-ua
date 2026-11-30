@@ -26,6 +26,12 @@
     "lbl:bbox":"31.47869,47.98504,31.51869,48.02504",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8186163969445: \"387e4a08-5294-4185-9da0-098e6266f14b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":699477
+        "gn:id":699477,
+        "ovtr:id":"387e4a08-5294-4185-9da0-098e6266f14b"
     },
     "wof:country":"UA",
     "wof:geomhash":"5a867f4abd4b7dfc7554be1ee47a24b3",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259647331,
-    "wof:lastmodified":1566594255,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novomar'yevka",
     "wof:parent_id":102088217,
     "wof:placetype":"locality",

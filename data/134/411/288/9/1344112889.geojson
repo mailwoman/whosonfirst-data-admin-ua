@@ -26,6 +26,12 @@
     "lbl:bbox":"29.3026,48.97681,29.3426,49.01681",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8465897011645: \"b000ea2d-cc24-43e1-85e7-78ec18852a7e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":694396
+        "gn:id":694396,
+        "ovtr:id":"b000ea2d-cc24-43e1-85e7-78ec18852a7e"
     },
     "wof:country":"UA",
     "wof:geomhash":"514a12fba3a9d91086105536d8e0d4fe",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1344112889,
-    "wof:lastmodified":1566591691,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shabel'naya",
     "wof:parent_id":102088381,
     "wof:placetype":"locality",

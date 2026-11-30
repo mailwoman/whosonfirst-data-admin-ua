@@ -26,6 +26,12 @@
     "lbl:bbox":"28.63504,50.07636,28.67504,50.11636",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8763902253064: \"e8480952-72a7-4e9f-a13c-cb40f70bfa90\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11222831
+        "gn:id":11222831,
+        "ovtr:id":"e8480952-72a7-4e9f-a13c-cb40f70bfa90"
     },
     "wof:country":"UA",
     "wof:geomhash":"67b81ae26ab123e02b92ad7fc0270984",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1310156699,
-    "wof:lastmodified":1566592900,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pavlenivka",
     "wof:parent_id":1108815629,
     "wof:placetype":"locality",

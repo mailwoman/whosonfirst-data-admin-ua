@@ -26,6 +26,12 @@
     "lbl:bbox":"31.09744,47.36592,31.13744,47.40592",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8225813678031: \"63c9fffb-e993-40c1-b814-aa63d57623f7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":696487
+        "gn:id":696487,
+        "ovtr:id":"63c9fffb-e993-40c1-b814-aa63d57623f7"
     },
     "wof:country":"UA",
     "wof:geomhash":"13cc18e344e1d9d8e54ca50fd4395669",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1226306643,
-    "wof:lastmodified":1566594613,
+    "wof:lastmodified":1796066469,
     "wof:name":"Porech'ye",
     "wof:parent_id":102088065,
     "wof:placetype":"locality",

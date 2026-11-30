@@ -26,6 +26,12 @@
     "lbl:bbox":"26.57785,48.94587,26.61785,48.98587",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8583173621746: \"76528ee9-508e-4320-9a02-2efb79a20ff6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":704090
+        "gn:id":704090,
+        "ovtr:id":"76528ee9-508e-4320-9a02-2efb79a20ff6"
     },
     "wof:country":"UA",
     "wof:geomhash":"f8b41f180b681a51a7f16936096eff83",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310294089,
-    "wof:lastmodified":1566593016,
+    "wof:lastmodified":1796066469,
     "wof:name":"Krinichane",
     "wof:parent_id":102088237,
     "wof:placetype":"locality",

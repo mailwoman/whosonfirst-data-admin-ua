@@ -26,6 +26,12 @@
     "lbl:bbox":"24.51859,49.17141,24.55859,49.21141",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8002074607423: \"bf3eaec8-1c37-4efd-8a69-4255e316a1aa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":693720
+        "gn:id":693720,
+        "ovtr:id":"bf3eaec8-1c37-4efd-8a69-4255e316a1aa"
     },
     "wof:country":"UA",
     "wof:geomhash":"1a1a0cbba01c5c55600c66ac9aac539e",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1242669459,
-    "wof:lastmodified":1566594044,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sivka-Voynilov",
     "wof:parent_id":102088203,
     "wof:placetype":"locality",

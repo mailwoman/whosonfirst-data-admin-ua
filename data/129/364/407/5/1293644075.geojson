@@ -26,6 +26,12 @@
     "lbl:bbox":"22.87257,48.62455,22.91257,48.66455",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8086480252524: \"4b979d36-32b0-4b49-920c-efed032cbbc7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8250819
+        "gn:id":8250819,
+        "ovtr:id":"4b979d36-32b0-4b49-920c-efed032cbbc7"
     },
     "wof:country":"UA",
     "wof:geomhash":"9828a0b153c9778cc9ec7fa78722c591",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1293644075,
-    "wof:lastmodified":1566591849,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ploskyy Potik",
     "wof:parent_id":102088061,
     "wof:placetype":"locality",

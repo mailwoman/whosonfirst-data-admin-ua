@@ -26,6 +26,12 @@
     "lbl:bbox":"27.45843,49.32276,27.49843,49.36276",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8651652758823: \"a7f8c106-efa8-44d6-87da-ff2656438697\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":695417
+        "gn:id":695417,
+        "ovtr:id":"a7f8c106-efa8-44d6-87da-ff2656438697"
     },
     "wof:country":"UA",
     "wof:geomhash":"bfdefbaa6a21a2b26d32cc26c1f978f5",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1327024249,
-    "wof:lastmodified":1566591189,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rossokhi",
     "wof:parent_id":102088343,
     "wof:placetype":"locality",

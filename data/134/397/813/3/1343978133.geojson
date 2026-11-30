@@ -26,6 +26,12 @@
     "lbl:bbox":"37.7325,49.35778,37.7725,49.39778",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8241743849290: \"d890b4df-dd45-4001-a329-bf238b031855\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":694102
+        "gn:id":694102,
+        "ovtr:id":"d890b4df-dd45-4001-a329-bf238b031855"
     },
     "wof:country":"UA",
     "wof:geomhash":"d7b6e4207a4390ce310ad56785cdd9e2",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1343978133,
-    "wof:lastmodified":1566591524,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shyykivka",
     "wof:parent_id":102088861,
     "wof:placetype":"locality",

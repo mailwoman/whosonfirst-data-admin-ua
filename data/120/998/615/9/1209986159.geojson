@@ -26,6 +26,12 @@
     "lbl:bbox":"25.17736,50.13307,25.21736,50.17307",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8815406717355: \"53ac5512-863c-4141-b726-937930e8dfd9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":705682
+        "gn:id":705682,
+        "ovtr:id":"53ac5512-863c-4141-b726-937930e8dfd9"
     },
     "wof:country":"UA",
     "wof:geomhash":"47bbb4964b73dc8d36a11650978f3a8f",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209986159,
-    "wof:lastmodified":1566592368,
+    "wof:lastmodified":1796066469,
     "wof:name":"Klekotuv",
     "wof:parent_id":102088491,
     "wof:placetype":"locality",

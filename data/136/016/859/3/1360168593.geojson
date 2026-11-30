@@ -26,6 +26,12 @@
     "lbl:bbox":"26.58135,49.01093,26.62135,49.05093",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8220923500973: \"eaf0e7b0-b5a0-401f-891e-b3a626387455\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":690034
+        "gn:id":690034,
+        "ovtr:id":"eaf0e7b0-b5a0-401f-891e-b3a626387455"
     },
     "wof:country":"UA",
     "wof:geomhash":"9650ff25df6f34c63517e046a2c90f2f",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1360168593,
-    "wof:lastmodified":1566593146,
+    "wof:lastmodified":1796066469,
     "wof:name":"Velykyy Karabchiyiv",
     "wof:parent_id":102088337,
     "wof:placetype":"locality",

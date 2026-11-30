@@ -26,6 +26,12 @@
     "lbl:bbox":"30.53482,47.95639,30.57482,47.99639",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8222794014335: \"95116eb0-3b0e-4409-b8cd-c81e5d33c780\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":711972
+        "gn:id":711972,
+        "ovtr:id":"95116eb0-3b0e-4409-b8cd-c81e5d33c780"
     },
     "wof:country":"UA",
     "wof:geomhash":"1225a6af5edfb6bf4598eca9602b65eb",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326612137,
-    "wof:lastmodified":1566591147,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bogachevka",
     "wof:parent_id":102088173,
     "wof:placetype":"locality",

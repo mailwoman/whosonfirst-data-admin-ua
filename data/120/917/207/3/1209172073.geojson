@@ -26,6 +26,12 @@
     "lbl:bbox":"29.88035,48.60224,29.92035,48.64224",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8035993706242: \"c1afa39a-5bbc-4a78-9470-b7a761ce1889\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":710480
+        "gn:id":710480,
+        "ovtr:id":"c1afa39a-5bbc-4a78-9470-b7a761ce1889"
     },
     "wof:country":"UA",
     "wof:geomhash":"e7941592c2dff0775d0774cd46048fe4",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1209172073,
-    "wof:lastmodified":1566592576,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chevonyy Kut",
     "wof:parent_id":85633805,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"26.99376,48.88039,27.03376,48.92039",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8289683881249: \"e076adec-21e5-415c-92da-ae4a7b926689\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":695252
+        "gn:id":695252,
+        "ovtr:id":"e076adec-21e5-415c-92da-ae4a7b926689"
     },
     "wof:country":"UA",
     "wof:geomhash":"5ce3df21fc69e8c6f834f7ccc8e65582",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1309789705,
-    "wof:lastmodified":1566593819,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ruda Gorchichanskaya",
     "wof:parent_id":102088237,
     "wof:placetype":"locality",

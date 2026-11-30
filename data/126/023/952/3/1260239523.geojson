@@ -26,6 +26,12 @@
     "lbl:bbox":"28.99352,48.75385,29.03352,48.79385",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8112902168232: \"da63c9cb-4d7d-4831-81a2-de8617d37a1a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":693629
+        "gn:id":693629,
+        "ovtr:id":"da63c9cb-4d7d-4831-81a2-de8617d37a1a"
     },
     "wof:country":"UA",
     "wof:geomhash":"3778109312c4b06ebdec5ef6bda2f4b9",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260239523,
-    "wof:lastmodified":1566592701,
+    "wof:lastmodified":1796066469,
     "wof:name":"Skritskoye",
     "wof:parent_id":102088351,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"35.62435,49.76206,35.66435,49.80206",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8849444626033: \"92d1f65b-3ef9-48b2-b553-8dd090f6232b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8678205
+        "gn:id":8678205,
+        "ovtr:id":"92d1f65b-3ef9-48b2-b553-8dd090f6232b"
     },
     "wof:country":"UA",
     "wof:geomhash":"a5b98c6873d98f9f571b37487357563c",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226769951,
-    "wof:lastmodified":1566594549,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kazachenkivka",
     "wof:parent_id":102088871,
     "wof:placetype":"locality",

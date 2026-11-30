@@ -26,6 +26,12 @@
     "lbl:bbox":"30.68744,49.9278,30.72744,49.9678",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8717960058252: \"464c7686-0b40-4984-9a58-e0cb5f5afa08\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":708290
+        "gn:id":708290,
+        "ovtr:id":"464c7686-0b40-4984-9a58-e0cb5f5afa08"
     },
     "wof:country":"UA",
     "wof:geomhash":"be59fd191e79f94158a79aca1bb47e01",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209686911,
-    "wof:lastmodified":1566592481,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gorokhovoye",
     "wof:parent_id":85633805,
     "wof:placetype":"locality",

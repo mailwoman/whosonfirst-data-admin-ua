@@ -26,6 +26,12 @@
     "lbl:bbox":"24.30297,50.1056,24.34297,50.1456",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8316450138688: \"cbfd5f58-d149-42a7-8c44-b31c8e04af1a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":688588
+        "gn:id":688588,
+        "ovtr:id":"cbfd5f58-d149-42a7-8c44-b31c8e04af1a"
     },
     "wof:country":"UA",
     "wof:geomhash":"f9b0f813c4b934d7e2f404c61728c79a",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259452849,
-    "wof:lastmodified":1566594368,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yagonya",
     "wof:parent_id":102088459,
     "wof:placetype":"locality",

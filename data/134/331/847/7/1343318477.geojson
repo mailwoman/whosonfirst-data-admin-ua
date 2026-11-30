@@ -26,6 +26,12 @@
     "lbl:bbox":"33.50053,52.26819,33.54053,52.30819",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8212581967854: \"3be689f8-c1a6-46df-bdba-fbe9b879b0e9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":702488
+        "gn:id":702488,
+        "ovtr:id":"3be689f8-c1a6-46df-bdba-fbe9b879b0e9"
     },
     "wof:country":"UA",
     "wof:geomhash":"ce7823b3b9b128ff620c24e28f3d13a5",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343318477,
-    "wof:lastmodified":1566591484,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lyubakhov",
     "wof:parent_id":102089029,
     "wof:placetype":"locality",

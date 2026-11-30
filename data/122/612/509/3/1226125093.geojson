@@ -26,6 +26,12 @@
     "lbl:bbox":"24.87042,50.12741,24.91042,50.16741",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8106032210662: \"319e0515-5eee-4a06-bf7b-dd0168d227b6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":701915
+        "gn:id":701915,
+        "ovtr:id":"319e0515-5eee-4a06-bf7b-dd0168d227b6"
     },
     "wof:country":"UA",
     "wof:geomhash":"17e304d9f76fd82c68a241982c6f1431",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226125093,
-    "wof:lastmodified":1566594578,
+    "wof:lastmodified":1796066469,
     "wof:name":"Manastyrek",
     "wof:parent_id":102088491,
     "wof:placetype":"locality",

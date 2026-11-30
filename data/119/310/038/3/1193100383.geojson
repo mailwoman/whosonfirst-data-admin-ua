@@ -26,6 +26,12 @@
     "lbl:bbox":"30.11333,47.57147,30.15333,47.61147",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8673130046334: \"2c9190a2-e5e9-4c1b-aa1c-8064a7bc3823\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":689966
+        "gn:id":689966,
+        "ovtr:id":"2c9190a2-e5e9-4c1b-aa1c-8064a7bc3823"
     },
     "wof:country":"UA",
     "wof:geomhash":"22660672a7a6b7216e9ac86e34e7bde0",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1193100383,
-    "wof:lastmodified":1566592685,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verbovo",
     "wof:parent_id":102088083,
     "wof:placetype":"locality",

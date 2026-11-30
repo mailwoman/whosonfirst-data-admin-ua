@@ -26,6 +26,12 @@
     "lbl:bbox":"26.22056,49.34122,26.26056,49.38122",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8523951122307: \"91d141c9-dc6f-49a8-a1be-c599658623b3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":687478
+        "gn:id":687478,
+        "ovtr:id":"91d141c9-dc6f-49a8-a1be-c599658623b3"
     },
     "wof:country":"UA",
     "wof:geomhash":"1ab1e3ca4466b41768e9bff47370f6e5",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310174095,
-    "wof:lastmodified":1566593022,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zaychiki",
     "wof:parent_id":102088397,
     "wof:placetype":"locality",

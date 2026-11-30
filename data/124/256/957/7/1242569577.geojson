@@ -26,6 +26,12 @@
     "lbl:bbox":"25.36586,48.51112,25.40586,48.55112",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8566949762002: \"38cbed03-7439-46cd-8909-ee65b0ba09f6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":695725
+        "gn:id":695725,
+        "ovtr:id":"38cbed03-7439-46cd-8909-ee65b0ba09f6"
     },
     "wof:country":"UA",
     "wof:geomhash":"aeeece3a39dc35c8d6799f2b325506cd",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1242569577,
-    "wof:lastmodified":1566594062,
+    "wof:lastmodified":1796066469,
     "wof:name":"Razhnevy Polya",
     "wof:parent_id":102088087,
     "wof:placetype":"locality",

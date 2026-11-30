@@ -26,6 +26,12 @@
     "lbl:bbox":"27.76597,49.34618,27.80597,49.38618",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8602162272327: \"e46a5ec4-6ee8-4787-9ef2-1ba86618ec4a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":701516
+        "gn:id":701516,
+        "ovtr:id":"e46a5ec4-6ee8-4787-9ef2-1ba86618ec4a"
     },
     "wof:country":"UA",
     "wof:geomhash":"a9bfab5006f18cc5df75906b1e6ab0fe",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259366815,
-    "wof:lastmodified":1566594221,
+    "wof:lastmodified":1796066469,
     "wof:name":"Maydan-Verbetskiy",
     "wof:parent_id":102088391,
     "wof:placetype":"locality",

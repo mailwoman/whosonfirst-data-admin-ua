@@ -26,6 +26,12 @@
     "lbl:bbox":"38.71504,48.98822,38.75504,49.02822",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8752927088597: \"69785cbc-0e03-4f11-87e5-9458bfda747b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":699971
+        "gn:id":699971,
+        "ovtr:id":"69785cbc-0e03-4f11-87e5-9458bfda747b"
     },
     "wof:country":"UA",
     "wof:geomhash":"6a93dd11cf6aad51d8ec60bd75a47738",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276951343,
-    "wof:lastmodified":1566592191,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nizhniy Sukhodil",
     "wof:parent_id":102088867,
     "wof:placetype":"locality",

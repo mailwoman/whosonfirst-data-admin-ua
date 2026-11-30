@@ -26,6 +26,12 @@
     "lbl:bbox":"29.13306,48.88287,29.17306,48.92287",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8035642205803: \"2a965eda-c6e2-4971-b4da-2943b160c976\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":688666
+        "gn:id":688666,
+        "ovtr:id":"2a965eda-c6e2-4971-b4da-2943b160c976"
     },
     "wof:country":"UA",
     "wof:geomhash":"00c102e7504bb008c090704531ed47c0",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209472919,
-    "wof:lastmodified":1566592454,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vysshaya Kropivna",
     "wof:parent_id":85633805,
     "wof:placetype":"locality",

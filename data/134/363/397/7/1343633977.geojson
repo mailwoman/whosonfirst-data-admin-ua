@@ -26,6 +26,12 @@
     "lbl:bbox":"23.2747,49.5964,23.3147,49.6364",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8492986874034: \"0564e246-f254-4796-840a-e9b0e814cdfb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":687661
+        "gn:id":687661,
+        "ovtr:id":"0564e246-f254-4796-840a-e9b0e814cdfb"
     },
     "wof:country":"UA",
     "wof:geomhash":"cb6bf7fd3fe32a3cd4e733f40aea5266",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343633977,
-    "wof:lastmodified":1566591525,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zarayskoye",
     "wof:parent_id":1108815683,
     "wof:placetype":"locality",

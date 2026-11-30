@@ -26,6 +26,12 @@
     "lbl:bbox":"26.11263,50.01802,26.15263,50.05802",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8064676419973: \"c0316e65-daf0-4eac-9b48-d8355e0aa788\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":689218
+        "gn:id":689218,
+        "ovtr:id":"c0316e65-daf0-4eac-9b48-d8355e0aa788"
     },
     "wof:country":"UA",
     "wof:geomhash":"94bb11b92bf4cb5dd54e8401d8c47b70",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310669587,
-    "wof:lastmodified":1566593054,
+    "wof:lastmodified":1796066469,
     "wof:name":"Volkovtse",
     "wof:parent_id":102088517,
     "wof:placetype":"locality",

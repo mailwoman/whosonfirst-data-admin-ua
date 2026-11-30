@@ -26,6 +26,12 @@
     "lbl:bbox":"26.20692,48.95914,26.24692,48.99914",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8710247265464: \"11978da5-4c89-4cad-9305-8455f8d725cf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":690204
+        "gn:id":690204,
+        "ovtr:id":"11978da5-4c89-4cad-9305-8455f8d725cf"
     },
     "wof:country":"UA",
     "wof:geomhash":"f199e8538da0e9d94e365e79f0d5d006",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1243448697,
-    "wof:lastmodified":1566594213,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zelenaya Slobodka",
     "wof:parent_id":102088243,
     "wof:placetype":"locality",

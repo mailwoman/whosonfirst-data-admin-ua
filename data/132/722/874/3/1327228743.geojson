@@ -26,6 +26,12 @@
     "lbl:bbox":"24.73597,48.60076,24.77597,48.64076",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8250698449125: \"24356d02-cbb2-4de7-bf4d-ea89fb342c48\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":692993
+        "gn:id":692993,
+        "ovtr:id":"24356d02-cbb2-4de7-bf4d-ea89fb342c48"
     },
     "wof:country":"UA",
     "wof:geomhash":"af424ae6a5541ddefc5497ccf683c5b0",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1327228743,
-    "wof:lastmodified":1566591157,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sredniy Maydan",
     "wof:parent_id":102088099,
     "wof:placetype":"locality",

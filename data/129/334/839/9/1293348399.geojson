@@ -26,6 +26,12 @@
     "lbl:bbox":"29.33551,49.35644,29.37551,49.39644",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8022077950858: \"de1ba395-4ec8-4f4a-a14c-7e322c007c0b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":708991
+        "gn:id":708991,
+        "ovtr:id":"de1ba395-4ec8-4f4a-a14c-7e322c007c0b"
     },
     "wof:country":"UA",
     "wof:geomhash":"08daafe2172443645c4befc5eae667f3",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293348399,
-    "wof:lastmodified":1566591968,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gannovka",
     "wof:parent_id":102088433,
     "wof:placetype":"locality",

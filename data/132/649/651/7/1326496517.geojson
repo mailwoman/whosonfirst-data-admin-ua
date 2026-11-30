@@ -26,6 +26,12 @@
     "lbl:bbox":"29.95755,47.10635,29.99755,47.14635",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8068071719567: \"0795105b-8133-442d-82a1-3747f0d8fc81\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":709846
+        "gn:id":709846,
+        "ovtr:id":"0795105b-8133-442d-82a1-3747f0d8fc81"
     },
     "wof:country":"UA",
     "wof:geomhash":"4f31d015071f4dac90f2168c472284b6",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1326496517,
-    "wof:lastmodified":1566591206,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dobryy Luk",
     "wof:parent_id":102088003,
     "wof:placetype":"locality",

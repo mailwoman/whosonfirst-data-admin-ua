@@ -26,6 +26,12 @@
     "lbl:bbox":"25.51391,48.90858,25.55391,48.94858",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8148463684601: \"2baac3f6-69de-4584-a4a6-c35b5714618f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":696384
+        "gn:id":696384,
+        "ovtr:id":"2baac3f6-69de-4584-a4a6-c35b5714618f"
     },
     "wof:country":"UA",
     "wof:geomhash":"1e756433cf3ea5d262f70d5bf9378ba7",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1327392259,
-    "wof:lastmodified":1566591065,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pozhezhe",
     "wof:parent_id":102088225,
     "wof:placetype":"locality",

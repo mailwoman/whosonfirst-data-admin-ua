@@ -26,6 +26,12 @@
     "lbl:bbox":"31.72792,46.99261,31.76792,47.03261",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8878220028846: \"062fb7f6-d212-43b7-a24b-b044a0c27e87\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6201384
+        "gn:id":6201384,
+        "ovtr:id":"062fb7f6-d212-43b7-a24b-b044a0c27e87"
     },
     "wof:country":"UA",
     "wof:geomhash":"2ae431ae51eba76c3e4605aadf16560f",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310672389,
-    "wof:lastmodified":1566593087,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zelenyy Yar",
     "wof:parent_id":1108815757,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"28.26264,49.43223,28.30264,49.47223",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8489319221758: \"21e49f6c-12d2-4ec3-a83f-2dee30941aeb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":707013
+        "gn:id":707013,
+        "ovtr:id":"21e49f6c-12d2-4ec3-a83f-2dee30941aeb"
     },
     "wof:country":"UA",
     "wof:geomhash":"e5dc3f335d848ebb1608405e729e8ac3",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1193246969,
-    "wof:lastmodified":1566592633,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kamennaya Gorka",
     "wof:parent_id":102088463,
     "wof:placetype":"locality",

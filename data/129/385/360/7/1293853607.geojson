@@ -26,6 +26,12 @@
     "lbl:bbox":"24.16092,50.0577,24.20092,50.0977",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8604863675840: \"06995d01-4a66-4cc3-839b-524c1ce8243a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":689068
+        "gn:id":689068,
+        "ovtr:id":"06995d01-4a66-4cc3-839b-524c1ce8243a"
     },
     "wof:country":"UA",
     "wof:geomhash":"68da43bff2ffcc4850db7a57fe54a3ac",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293853607,
-    "wof:lastmodified":1566591894,
+    "wof:lastmodified":1796066469,
     "wof:name":"Volya Zhultanetska",
     "wof:parent_id":102088459,
     "wof:placetype":"locality",

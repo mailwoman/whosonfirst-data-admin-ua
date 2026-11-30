@@ -26,6 +26,12 @@
     "lbl:bbox":"24.72391,49.22548,24.76391,49.26548",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8505229081278: \"e98d1c71-fa3d-4600-9ed3-ca868a243628\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":687209
+        "gn:id":687209,
+        "ovtr:id":"e98d1c71-fa3d-4600-9ed3-ca868a243628"
     },
     "wof:country":"UA",
     "wof:geomhash":"1b75d773b35eda439535be0c00754158",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326651521,
-    "wof:lastmodified":1566591261,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zhelibory",
     "wof:parent_id":102088223,
     "wof:placetype":"locality",

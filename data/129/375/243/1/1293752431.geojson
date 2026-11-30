@@ -26,6 +26,12 @@
     "lbl:bbox":"26.03017,49.92262,26.07017,49.96262",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8379788376272: \"5f0ae99f-b789-48cc-9b17-c6a1cc021281\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":688570
+        "gn:id":688570,
+        "ovtr:id":"5f0ae99f-b789-48cc-9b17-c6a1cc021281"
     },
     "wof:country":"UA",
     "wof:geomhash":"749a4a01ba3b5c07b6304d477f5715bf",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293752431,
-    "wof:lastmodified":1566592058,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yakimovtsy",
     "wof:parent_id":102088441,
     "wof:placetype":"locality",

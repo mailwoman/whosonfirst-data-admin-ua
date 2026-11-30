@@ -26,6 +26,12 @@
     "lbl:bbox":"26.07125,49.53063,26.11125,49.57063",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8339809002316: \"bc86019a-071b-4ef2-b1f3-97bc06b45100\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":692187
+        "gn:id":692187,
+        "ovtr:id":"bc86019a-071b-4ef2-b1f3-97bc06b45100"
     },
     "wof:country":"UA",
     "wof:geomhash":"72851d269df54e137ca7a513ad6622d3",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260251061,
-    "wof:lastmodified":1566592723,
+    "wof:lastmodified":1796066469,
     "wof:name":"Supranuvka",
     "wof:parent_id":102088379,
     "wof:placetype":"locality",

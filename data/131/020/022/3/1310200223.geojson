@@ -26,6 +26,12 @@
     "lbl:bbox":"32.6495,48.18241,32.6895,48.22241",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8004028001843: \"232d08fd-3f3d-4716-a935-3aed9ca96a6f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":699561
+        "gn:id":699561,
+        "ovtr:id":"232d08fd-3f3d-4716-a935-3aed9ca96a6f"
     },
     "wof:country":"UA",
     "wof:geomhash":"b695c42ccf06d5d6f2e85f2cf6761c35",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310200223,
-    "wof:lastmodified":1566592996,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novogrigor'yevka Pervaya",
     "wof:parent_id":85688881,
     "wof:placetype":"locality",

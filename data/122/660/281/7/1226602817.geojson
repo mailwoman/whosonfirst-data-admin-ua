@@ -26,6 +26,12 @@
     "lbl:bbox":"29.21057,48.28687,29.25057,48.32687",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8363131762074: \"8cbfab07-c38a-49a7-b8cc-0a9431255cd5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":712875
+        "gn:id":712875,
+        "ovtr:id":"8cbfab07-c38a-49a7-b8cc-0a9431255cd5"
     },
     "wof:country":"UA",
     "wof:geomhash":"b23f63f17cbaf9318f573955781603c8",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226602817,
-    "wof:lastmodified":1566594480,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bandurovka",
     "wof:parent_id":102088163,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"32.65456,47.93063,32.69456,47.97063",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8293690909519: \"e6b3aaff-a0c7-47ca-a68d-042798325628\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":699063
+        "gn:id":699063,
+        "ovtr:id":"e6b3aaff-a0c7-47ca-a68d-042798325628"
     },
     "wof:country":"UA",
     "wof:geomhash":"97bec5ebb93fdd7b34558a905aa6caa7",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1276784261,
-    "wof:lastmodified":1566592253,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novo-Ustinovka",
     "wof:parent_id":102088277,
     "wof:placetype":"locality",

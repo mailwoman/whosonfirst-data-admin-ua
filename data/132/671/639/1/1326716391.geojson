@@ -26,6 +26,12 @@
     "lbl:bbox":"29.58809,49.48292,29.62809,49.52292",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8788197783423: \"922abeaf-e300-43a3-a784-d0486d317eaa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":701772
+        "gn:id":701772,
+        "ovtr:id":"922abeaf-e300-43a3-a784-d0486d317eaa"
     },
     "wof:country":"UA",
     "wof:geomhash":"3099ee6cb591a093becf02c90751b6da",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326716391,
-    "wof:lastmodified":1566591212,
+    "wof:lastmodified":1796066469,
     "wof:name":"Marmuliyevka",
     "wof:parent_id":102088511,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"29.1084,49.0252,29.1484,49.0652",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8228587509794: \"52d94792-38ec-4c3a-bf88-606ca54c145d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":688792
+        "gn:id":688792,
+        "ovtr:id":"52d94792-38ec-4c3a-bf88-606ca54c145d"
     },
     "wof:country":"UA",
     "wof:geomhash":"624fa4dfd24c1142b3c406cbace665cc",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293069515,
-    "wof:lastmodified":1566591836,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vyazovytsya",
     "wof:parent_id":102088381,
     "wof:placetype":"locality",

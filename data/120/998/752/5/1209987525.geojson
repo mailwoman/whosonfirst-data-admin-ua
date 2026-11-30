@@ -26,6 +26,12 @@
     "lbl:bbox":"31.13507,49.66204,31.17507,49.70204",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8213794324317: \"f5072147-2de4-4516-9890-72dc10842978\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":688158
+        "gn:id":688158,
+        "ovtr:id":"f5072147-2de4-4516-9890-72dc10842978"
     },
     "wof:country":"UA",
     "wof:geomhash":"9de6f1b7b27732497c70b897ed12d6e0",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209987525,
-    "wof:lastmodified":1566592364,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yemchikha",
     "wof:parent_id":102088649,
     "wof:placetype":"locality",

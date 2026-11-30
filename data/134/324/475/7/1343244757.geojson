@@ -26,6 +26,12 @@
     "lbl:bbox":"23.01037,48.86698,23.05037,48.90698",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8574650572431: \"e3dcf93e-c012-4d59-ab8f-b74847de7651\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":689895
+        "gn:id":689895,
+        "ovtr:id":"e3dcf93e-c012-4d59-ab8f-b74847de7651"
     },
     "wof:country":"UA",
     "wof:geomhash":"9b8155bd93cf1ea85d15bb2537e3affb",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1343244757,
-    "wof:lastmodified":1566591594,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verkhnye Husyne",
     "wof:parent_id":102088171,
     "wof:placetype":"locality",

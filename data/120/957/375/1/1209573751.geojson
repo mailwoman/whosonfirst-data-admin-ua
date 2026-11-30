@@ -26,6 +26,12 @@
     "lbl:bbox":"25.97907,48.95849,26.01907,48.99849",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8061402871682: \"f2e6d829-6887-4ba1-bd1c-833bb0b2500b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":710924
+        "gn:id":710924,
+        "ovtr:id":"f2e6d829-6887-4ba1-bd1c-833bb0b2500b"
     },
     "wof:country":"UA",
     "wof:geomhash":"8cd3ddc2170507e38bc00d441167c4a1",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209573751,
-    "wof:lastmodified":1566592476,
+    "wof:lastmodified":1796066469,
     "wof:name":"Malyye Chernokontsy",
     "wof:parent_id":85633805,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"28.20189,49.42082,28.24189,49.46082",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8382464867123: \"db893a23-9b9e-4dc4-b8e4-5402b6c6619c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":701538
+        "gn:id":701538,
+        "ovtr:id":"db893a23-9b9e-4dc4-b8e4-5402b6c6619c"
     },
     "wof:country":"UA",
     "wof:geomhash":"00d81a1ed623f78180d6914a21f70307",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310173807,
-    "wof:lastmodified":1566593026,
+    "wof:lastmodified":1796066469,
     "wof:name":"Maydan-Bobrik",
     "wof:parent_id":102088419,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"36.33158,48.87755,36.37158,48.91755",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8204879690058: \"e2750e5e-2420-4679-b298-edcdae97a094\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11069312
+        "gn:id":11069312,
+        "ovtr:id":"e2750e5e-2420-4679-b298-edcdae97a094"
     },
     "wof:country":"UA",
     "wof:geomhash":"83377d0944f641751674b36624af6a1e",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1293803981,
-    "wof:lastmodified":1566592032,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pisivs'ke",
     "wof:parent_id":1108730659,
     "wof:placetype":"locality",

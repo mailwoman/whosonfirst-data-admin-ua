@@ -26,6 +26,12 @@
     "lbl:bbox":"30.7797,47.42277,30.8197,47.46277",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8497606499211: \"6f853d44-13aa-4189-b45f-88312a242635\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":699331
+        "gn:id":699331,
+        "ovtr:id":"6f853d44-13aa-4189-b45f-88312a242635"
     },
     "wof:country":"UA",
     "wof:geomhash":"f9b837bff5d8b7a0b2eb66bbba2395be",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1260355585,
-    "wof:lastmodified":1566592785,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novo-Pokrovka",
     "wof:parent_id":102088075,
     "wof:placetype":"locality",

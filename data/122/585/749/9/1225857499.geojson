@@ -26,6 +26,12 @@
     "lbl:bbox":"32.50946,51.54054,32.54946,51.58054",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8318892116692: \"f106dec2-06c0-44d5-84b3-f5caf814a3f7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8198479
+        "gn:id":8198479,
+        "ovtr:id":"f106dec2-06c0-44d5-84b3-f5caf814a3f7"
     },
     "wof:country":"UA",
     "wof:geomhash":"925c866aa08dcdcf4cbd2a01966d99db",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1225857499,
-    "wof:lastmodified":1566594655,
+    "wof:lastmodified":1796066469,
     "wof:name":"Masalayivka",
     "wof:parent_id":102089005,
     "wof:placetype":"locality",

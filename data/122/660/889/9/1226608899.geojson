@@ -26,6 +26,12 @@
     "lbl:bbox":"30.74453,47.82917,30.78453,47.86917",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8403214910848: \"2cb9e976-ffa1-4320-8d94-0226cf91246d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":699693
+        "gn:id":699693,
+        "ovtr:id":"2cb9e976-ffa1-4320-8d94-0226cf91246d"
     },
     "wof:country":"UA",
     "wof:geomhash":"2415fb08b3917a5ed51cef178b47a703",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226608899,
-    "wof:lastmodified":1566594479,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novoandreyevka",
     "wof:parent_id":1108815681,
     "wof:placetype":"locality",

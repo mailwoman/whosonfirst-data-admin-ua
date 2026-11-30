@@ -26,6 +26,12 @@
     "lbl:bbox":"30.08079,47.01625,30.12079,47.05625",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8000183292631: \"1297c6bd-f598-4836-aa39-85f247ba9e5c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":700463
+        "gn:id":700463,
+        "ovtr:id":"1297c6bd-f598-4836-aa39-85f247ba9e5c"
     },
     "wof:country":"UA",
     "wof:geomhash":"76485f03154b98503f4856db3f6f825b",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310268145,
-    "wof:lastmodified":1566593038,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nalivaykovo",
     "wof:parent_id":102088003,
     "wof:placetype":"locality",

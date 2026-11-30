@@ -26,6 +26,12 @@
     "lbl:bbox":"31.72286,46.86487,31.76286,46.90487",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8007923252822: \"fc990bba-6088-468b-a4d9-0fa4145ebaed\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":712183
+        "gn:id":712183,
+        "ovtr:id":"fc990bba-6088-468b-a4d9-0fa4145ebaed"
     },
     "wof:country":"UA",
     "wof:geomhash":"46ab5576081c353eccc2f839ac3843af",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1343442955,
-    "wof:lastmodified":1566591754,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bezvodnyy",
     "wof:parent_id":1108815757,
     "wof:placetype":"locality",

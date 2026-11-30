@@ -26,6 +26,12 @@
     "lbl:bbox":"34.86333,47.93,34.90333,47.97",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8060866396532: \"a3734e91-2dca-4b27-bcc7-7eb8ae751897\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":689666
+        "gn:id":689666,
+        "ovtr:id":"a3734e91-2dca-4b27-bcc7-7eb8ae751897"
     },
     "wof:country":"UA",
     "wof:geomhash":"003649b582cefff830e6d28232e2f0cd",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1242896713,
-    "wof:lastmodified":1566594021,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chervonoukrayinka",
     "wof:parent_id":102088361,
     "wof:placetype":"locality",
